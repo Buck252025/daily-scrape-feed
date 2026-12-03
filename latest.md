@@ -1,75 +1,74 @@
-# Daily Scrape — December 2, 2026
+# Daily Scrape — December 3, 2026
 
 ## Top Story
-LLM infrastructure is becoming the new bottleneck for cost-conscious builders. Hacker News is heavily discussing prompt caching trade-offs (Claude's 5-minute window vs GPT's 30-minute), with 399 upvotes and 173 comments—signaling that SMBs and consultants are now optimizing for token economics, not just capability. This shift means your AI integration pitch needs to include caching strategy and total cost of ownership, not just "which model is smarter."
+Post-quantum cryptography is becoming a live industry priority, not a future concern. OpenAI and major tech players just released a joint statement on the transition (409 HN points, 383 comments), signaling that the cryptographic infrastructure securing the internet is shifting *now*. For AI integration consultants selling services, this means client security audits and compliance readiness around quantum-resistant encryption are becoming a concrete selling motion—not theoretical risk.
 
 ## What People Are Saying
-- The LLM caching debate reveals real friction: engineers are calculating pause costs between API calls and cache expiration windows, suggesting that production AI deployments are moving past POC phase into cost-optimization mode where milliseconds and token reuse matter.
-- Code-driven AI outputs (generating structured illustrations via code rather than image models) are gaining traction with 209 HN points—teams are discovering that AI-generated images often aren't the answer; instead, using LLMs to output code that generates visuals is more reliable and controllable, reshaping how consultants should pitch AI-augmented workflows.
-- GaryVee's volume on team engagement and meeting efficiency signals that founder anxiety around "people still not getting it" is high—there's clear market hunger for frameworks on change management and adoption, not just tool adoption.
+- The debate over AI model transparency is heating up. A post arguing "Anthropic and OpenAI should release their secret internal models" hit 801 HN points with 513 comments, suggesting deep community frustration with closed-box reasoning—this signals your clients will increasingly demand explainability and auditability in the AI tools they adopt.
+- Boris Cherny (Claude Code lead) posted on Threads that Anthropic is shipping automated PR review directly in Claude Code with zero developer setup required—just enable it and pick repos. This is the productization of AI-as-QA moving from beta hype to embedded workflow, a tangible pitch for SMBs evaluating code integration tools.
+- Michael Cembalest is making AI prediction content that resonates (The Diary Of A CEO episode title: "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning!"), suggesting the narrative has shifted from "AI upside" to "AI risk preparedness"—your positioning should reflect clients needing defensive and compliant AI strategies.
 
 ## Updates
-- TinyGo 0.45.0 released with 151 HN points—edge AI and embedded LLM inference are moving forward, opening micro-deployment use cases for consultants selling AI to resource-constrained environments.
-- GoModel launched as an open-source LiteLLM alternative, gaining 60 points and 35 comments—the emergence of competing LLM gateway abstractions means SMBs now have multiple vendor-agnostic routing options, lowering lock-in risk and giving consultants a "you're not stuck" talking point.
+- Claude Code now includes automated PR review functionality with one-click setup—no developer configuration needed, just enable in settings and select repos (per Boris Cherny on Threads). Matters for SMB tech teams evaluating AI code tools.
+- SubQSavant released a 4M context window LLM (57 HN points, 15 comments)—niche but signals the context arms race continues; relevant if your clients are evaluating retrieval-augmented generation or document-heavy workflows.
+- OpenAI and partners published a joint statement on post-quantum cryptography transition, moving quantum-safe infrastructure from academic concern to industry coordination (409 HN points). Security posture is now a concrete compliance sales angle.
 
 ## Hacker News Today
-- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) — 399 pts &middot; [173 comments](https://news.ycombinator.com/item?id=50717029)
-- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — 209 pts &middot; [113 comments](https://news.ycombinator.com/item?id=50724017)
-- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic) — 155 pts &middot; [14 comments](https://news.ycombinator.com/item?id=50724245)
-- [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) — 151 pts &middot; [14 comments](https://news.ycombinator.com/item?id=50724771)
-- [Show HN: GoModel – an open-source AI gateway – LiteLLM alternative](https://gomodel.enterpilot.io/) — 60 pts &middot; [35 comments](https://news.ycombinator.com/item?id=50715415)
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) — 801 pts &middot; [513 comments](https://news.ycombinator.com/item?id=50735572)
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — 409 pts &middot; [383 comments](https://news.ycombinator.com/item?id=50740554)
+- [SubQSavant: 4M Context Window LLM](https://subq.ai/) — 57 pts &middot; [15 comments](https://news.ycombinator.com/item?id=50731233)
 
 ## On Threads
-**@boris_cherny** — Oct 6
+**@boris_cherny** — Oct 16
 
-> Full prompt
+> Admins turn it on in Claude Code settings and pick repos. From there, reviews run on every new PR, with no setup for developers.
 
-[View on Threads](https://www.threads.com/@boris_cherny/post/DeKq9N2GoEC)
+[View on Threads](https://www.threads.com/@boris_cherny/post/DekKPCvGbnM)
 
 ## New YouTube Videos
-- [Lex Fridman] "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506" — posted 13h ago
-  https://www.youtube.com/watch?v=69lmLakvDdE
+- [Fireship] "Did AI just crack the 49 year old math that secures the internet?" — posted 18h ago
+  https://www.youtube.com/watch?v=_uakNjlJ718
   No transcript available
 
-- [Dan Martell] "Would you train or fire these employees?" — posted 13h ago
-  https://www.youtube.com/watch?v=Ev7_yDn0uzI
+- [Dan Martell] "Matters, Doesn't Matter, or HURTFUL: Success Habits" — posted 17h ago
+  https://www.youtube.com/watch?v=5h52RqgQsHM
   No transcript available
 
-- [Dan Martell] "Stop using AI to do dumb things faster" — posted 19h ago
-  https://www.youtube.com/watch?v=-rqe3kT6w-Y
+- [Dan Martell] "You NEED to set these Grok Bots up" — posted 23h ago
+  https://www.youtube.com/watch?v=zBjv4LE_XwI
   No transcript available
 
-- [GaryVee] "How do you get your team to care?" — posted 9h ago
-  https://www.youtube.com/watch?v=dD6xbANTaS8
+- [Big Think] "What love bombing really is | Ramani Durvasula" — posted 21h ago
+  https://www.youtube.com/watch?v=2s-DTdhnX1k
   No transcript available
 
-- [GaryVee] "When did we all decide that we were god?" — posted 13h ago
-  https://www.youtube.com/watch?v=hrkznxofHrI
+- [GaryVee] "What Nike missed about resale" — posted 15h ago
+  https://www.youtube.com/watch?v=hUGy0aZwddw
   No transcript available
 
-- [GaryVee] "Stop defaulting to hour long meetings" — posted 14h ago
-  https://www.youtube.com/watch?v=nk9jbDSBQEA
+- [GaryVee] "How Gary spotted YouTube early" — posted 19h ago
+  https://www.youtube.com/watch?v=k5D9lijc4OA
   No transcript available
 
-- [GaryVee] "Small audience? Reply to everyone" — posted 15h ago
-  https://www.youtube.com/watch?v=gyiBpJJj_uI
+- [GaryVee] "Why a million looks easy online" — posted 22h ago
+  https://www.youtube.com/watch?v=P6rdeUmjAh8
   No transcript available
 
-- [GaryVee] "Reinvest in your business" — posted 20h ago
-  https://www.youtube.com/watch?v=YJDVRUg7L4I
+- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 6h ago
+  https://www.youtube.com/watch?v=H09zz0PMOIQ
   No transcript available
 
-- [The Diary Of A CEO] "YOUR CAMERAS ARE WATCHING YOU" — posted 13h ago
-  https://www.youtube.com/watch?v=2Be4F8AqnFU
+- [The Diary Of A CEO] "HOW CAN PARENTS PROTECT THEIR CHILDREN?" — posted 16h ago
+  https://www.youtube.com/watch?v=cRLxIzT19Y8
   No transcript available
 
-- [The Diary Of A CEO] "WE HAVE 18 MONTHS LEFT..." — posted 19h ago
-  https://www.youtube.com/watch?v=4CbQQ6dXxrA
+- [The Diary Of A CEO] "NEVER JOIN FREE WIFI!" — posted 23h ago
+  https://www.youtube.com/watch?v=4FmqOi3VPwc
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "Scientists in China reached deep inside the human brain without surge..."
-  https://www.tiktok.com/@gigaqian/video/7714491661866290446
+- [@gigaqian] "Comment US or CHINA: would you build on Amazon Ergo (number two) or K..."
+  https://www.tiktok.com/@gigaqian/video/7714856078999047437
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -78,4 +77,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-02T09:37:00.022Z*
+*Daily Scrape — 2026-12-03T13:59:42.982Z*
