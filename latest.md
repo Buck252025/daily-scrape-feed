@@ -1,22 +1,25 @@
-# Daily Scrape — December 3, 2026
+# Daily Scrape — December 4, 2026
 
 ## Top Story
-Post-quantum cryptography is becoming a live industry priority, not a future concern. OpenAI and major tech players just released a joint statement on the transition (409 HN points, 383 comments), signaling that the cryptographic infrastructure securing the internet is shifting *now*. For AI integration consultants selling services, this means client security audits and compliance readiness around quantum-resistant encryption are becoming a concrete selling motion—not theoretical risk.
+OpenAI's capital raising struggles are reshaping the AI startup landscape faster than expected. Hacker News is surfacing serious concerns about OpenAI missing revenue targets (207 points, 117 comments) and broader "air coming out of the bubble" sentiment (344 points, 315 comments)—this directly impacts SMBs and consultants planning AI adoption roadmaps, since it signals consolidation risk and potential price/availability changes for core LLM infrastructure over the next 12 months.
 
 ## What People Are Saying
-- The debate over AI model transparency is heating up. A post arguing "Anthropic and OpenAI should release their secret internal models" hit 801 HN points with 513 comments, suggesting deep community frustration with closed-box reasoning—this signals your clients will increasingly demand explainability and auditability in the AI tools they adopt.
-- Boris Cherny (Claude Code lead) posted on Threads that Anthropic is shipping automated PR review directly in Claude Code with zero developer setup required—just enable it and pick repos. This is the productization of AI-as-QA moving from beta hype to embedded workflow, a tangible pitch for SMBs evaluating code integration tools.
-- Michael Cembalest is making AI prediction content that resonates (The Diary Of A CEO episode title: "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning!"), suggesting the narrative has shifted from "AI upside" to "AI risk preparedness"—your positioning should reflect clients needing defensive and compliant AI strategies.
+- **The "quit big tech to build with AI" narrative is dominating HN conversation** (814 points, 429 comments on drawsolve.com): Engineers are leaving cushy roles to start AI-native companies, but the underlying thread suggests they're racing *before* the capital market tightens further—a clear signal that early-stage AI adoption by SMBs may face headwinds if funding dries up.
+- **Claude is becoming the operational backbone for developer workflows.** Boris Cherny (Claude Code lead) posted on Threads that admins can now enable automated PR reviews directly in Claude Code settings with zero developer setup—this is a concrete example of AI-as-infrastructure becoming plug-and-play, shifting the pitch from "AI as experiment" to "AI as default tool."
+- **Security vulnerabilities in production LLMs remain unsolved.** Claude still falls for old jailbreak exploits (128 points, HN), and there's emerging concern about private key extraction in production systems (316 points)—consultants selling AI solutions need to factor in security hardening as a mandatory line item, not an add-on.
 
 ## Updates
-- Claude Code now includes automated PR review functionality with one-click setup—no developer configuration needed, just enable in settings and select repos (per Boris Cherny on Threads). Matters for SMB tech teams evaluating AI code tools.
-- SubQSavant released a 4M context window LLM (57 HN points, 15 comments)—niche but signals the context arms race continues; relevant if your clients are evaluating retrieval-augmented generation or document-heavy workflows.
-- OpenAI and partners published a joint statement on post-quantum cryptography transition, moving quantum-safe infrastructure from academic concern to industry coordination (409 HN points). Security posture is now a concrete compliance sales angle.
+- **Claude adds personal finance capabilities** (201 points, 195 comments on HN): Claude now has built-in personal finance features, expanding beyond coding/text into domain-specific tooling—relevant for consultants pitching vertical-specific AI solutions.
+- **Google launches Gemini 4 Live with proactive video mode** (@gigaqian on TikTok): New video-first interaction model from Google, escalating the multimodal AI race and creating a new adoption conversation for SMBs focused on customer-facing applications.
+- **Claude Code now ships with integrated PR review automation** (Boris Cherny, Threads): Zero-setup automated code review is now a standard feature, lowering the barrier for teams to integrate AI into existing CI/CD pipelines without engineering overhead.
 
 ## Hacker News Today
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) — 801 pts &middot; [513 comments](https://news.ycombinator.com/item?id=50735572)
-- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — 409 pts &middot; [383 comments](https://news.ycombinator.com/item?id=50740554)
-- [SubQSavant: 4M Context Window LLM](https://subq.ai/) — 57 pts &middot; [15 comments](https://news.ycombinator.com/item?id=50731233)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) — 814 pts &middot; [429 comments](https://news.ycombinator.com/item?id=50754860)
+- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) — 344 pts &middot; [315 comments](https://news.ycombinator.com/item?id=50756365)
+- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) — 316 pts &middot; [60 comments](https://news.ycombinator.com/item?id=50758376)
+- [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) — 207 pts &middot; [117 comments](https://news.ycombinator.com/item?id=50760716)
+- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude) — 201 pts &middot; [195 comments](https://news.ycombinator.com/item?id=50754549)
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) — 128 pts &middot; [54 comments](https://news.ycombinator.com/item?id=50764475)
 
 ## On Threads
 **@boris_cherny** — Oct 16
@@ -26,49 +29,61 @@ Post-quantum cryptography is becoming a live industry priority, not a future con
 [View on Threads](https://www.threads.com/@boris_cherny/post/DekKPCvGbnM)
 
 ## New YouTube Videos
-- [Fireship] "Did AI just crack the 49 year old math that secures the internet?" — posted 18h ago
-  https://www.youtube.com/watch?v=_uakNjlJ718
+- [Fireship] "I tried Amazon's new open-weight model... can it beat China?" — posted 3h ago
+  https://www.youtube.com/watch?v=jB7dhzsucMs
   No transcript available
 
-- [Dan Martell] "Matters, Doesn't Matter, or HURTFUL: Success Habits" — posted 17h ago
-  https://www.youtube.com/watch?v=5h52RqgQsHM
+- [Greg Isenberg] "Startup Idea: Repair Agent that can see" — posted 2h ago
+  https://www.youtube.com/watch?v=L-vMIFI-GyI
   No transcript available
 
-- [Dan Martell] "You NEED to set these Grok Bots up" — posted 23h ago
-  https://www.youtube.com/watch?v=zBjv4LE_XwI
+- [Greg Isenberg] "Startup Idea: AI Secret Shopper" — posted 5h ago
+  https://www.youtube.com/watch?v=bjdJ51vWMR0
   No transcript available
 
-- [Big Think] "What love bombing really is | Ramani Durvasula" — posted 21h ago
-  https://www.youtube.com/watch?v=2s-DTdhnX1k
+- [Dan Martell] "3 AI Tools to make $1M" — posted 5h ago
+  https://www.youtube.com/watch?v=W8yQlc83Eh8
   No transcript available
 
-- [GaryVee] "What Nike missed about resale" — posted 15h ago
-  https://www.youtube.com/watch?v=hUGy0aZwddw
+- [Dan Martell] "Should you keep these tasks or delegate them?" — posted 23h ago
+  https://www.youtube.com/watch?v=UOJOvFRXkeE
   No transcript available
 
-- [GaryVee] "How Gary spotted YouTube early" — posted 19h ago
-  https://www.youtube.com/watch?v=k5D9lijc4OA
+- [Big Think] "How gaslighting actually works | Ramani Durvasula" — posted 3h ago
+  https://www.youtube.com/watch?v=lYHr5TjpVBE
   No transcript available
 
-- [GaryVee] "Why a million looks easy online" — posted 22h ago
-  https://www.youtube.com/watch?v=P6rdeUmjAh8
+- [Big Think] "We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping" — posted 6h ago
+  https://www.youtube.com/watch?v=kb3fTSKF96Q
   No transcript available
 
-- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 6h ago
+- [Tim Ferriss] "Do Psychedelics and Meditation Kill Your Ambition?" — posted 6h ago
+  https://www.youtube.com/watch?v=aYvuhF-NlIA
+  No transcript available
+
+- [Tim Ferriss] "Jason Fried — The Case Against Planning, Gliding and Not Grinding, and 21 Days Without Complaining" — posted 20h ago
+  https://www.youtube.com/watch?v=oWYj4wkVgwE
+  No transcript available
+
+- [GaryVee] "Brand is the ULTIMATE moat in the AI era" — posted 2h ago
+  https://www.youtube.com/watch?v=wDWV2h4Qals
+  No transcript available
+
+- [GaryVee] "The Next BIG Opportunity to Make Money Online" — posted 5h ago
+  https://www.youtube.com/watch?v=Tw4lcW3oNLQ
+  No transcript available
+
+- [GaryVee] "How to build an empire without being a jerk..." — posted 21h ago
+  https://www.youtube.com/watch?v=79YiGE8nyKU
+  No transcript available
+
+- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 2d ago
   https://www.youtube.com/watch?v=H09zz0PMOIQ
   No transcript available
 
-- [The Diary Of A CEO] "HOW CAN PARENTS PROTECT THEIR CHILDREN?" — posted 16h ago
-  https://www.youtube.com/watch?v=cRLxIzT19Y8
-  No transcript available
-
-- [The Diary Of A CEO] "NEVER JOIN FREE WIFI!" — posted 23h ago
-  https://www.youtube.com/watch?v=4FmqOi3VPwc
-  No transcript available
-
 ## Latest on TikTok
-- [@gigaqian] "Comment US or CHINA: would you build on Amazon Ergo (number two) or K..."
-  https://www.tiktok.com/@gigaqian/video/7714856078999047437
+- [@gigaqian] "Google just announced Gemini 4 Live. Its new proactive video mode let..."
+  https://www.tiktok.com/@gigaqian/video/7715235858089069838
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -77,4 +92,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-03T13:59:42.982Z*
+*Daily Scrape — 2026-12-04T19:59:19.130Z*
