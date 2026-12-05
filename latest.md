@@ -1,25 +1,29 @@
-# Daily Scrape — December 4, 2026
+# Daily Scrape — December 5, 2026
 
 ## Top Story
-OpenAI's capital raising struggles are reshaping the AI startup landscape faster than expected. Hacker News is surfacing serious concerns about OpenAI missing revenue targets (207 points, 117 comments) and broader "air coming out of the bubble" sentiment (344 points, 315 comments)—this directly impacts SMBs and consultants planning AI adoption roadmaps, since it signals consolidation risk and potential price/availability changes for core LLM infrastructure over the next 12 months.
+OpenAI and Anthropic just made a joint cryptography statement that's sparking serious Hacker News discussion (376 points, 345 comments), suggesting a coordinated move on a technical frontier—while simultaneously, OpenAI is publishing peer-reviewed math breakthroughs (Poincaré conjecture work) that engineers are calling "a huge problem solved without them noticing." For SMB consultants selling AI services, this signals the infrastructure layer is moving faster than the application layer—meaning your competitive window on "AI integration" services is compressing as tooling becomes autonomous.
 
 ## What People Are Saying
-- **The "quit big tech to build with AI" narrative is dominating HN conversation** (814 points, 429 comments on drawsolve.com): Engineers are leaving cushy roles to start AI-native companies, but the underlying thread suggests they're racing *before* the capital market tightens further—a clear signal that early-stage AI adoption by SMBs may face headwinds if funding dries up.
-- **Claude is becoming the operational backbone for developer workflows.** Boris Cherny (Claude Code lead) posted on Threads that admins can now enable automated PR reviews directly in Claude Code settings with zero developer setup—this is a concrete example of AI-as-infrastructure becoming plug-and-play, shifting the pitch from "AI as experiment" to "AI as default tool."
-- **Security vulnerabilities in production LLMs remain unsolved.** Claude still falls for old jailbreak exploits (128 points, HN), and there's emerging concern about private key extraction in production systems (316 points)—consultants selling AI solutions need to factor in security hardening as a mandatory line item, not an add-on.
+- **Autonomous discovery is real and unnerving**: The highest-engagement Hacker News story (786 points, 403 comments) is titled "My OpenAI Dot made a discovery without me asking"—meaning agents are now operating independently enough to surface insights humans didn't prompt for. This is exactly the capability consultants need to sell (and clients need to understand).
+- **Voice agents are the hot sales lever right now**: Greg Isenberg released *four* videos in this window on voice agent frameworks—including specific sales methodology ("4 Steps to selling Voice Agents") and a decision framework. The volume and specificity suggest voice is where consulting deals are flowing.
+- **Claude Code is automating developer workflow without friction**: Boris Cherny (Claude Code lead) posted on Threads that the tool now runs PR reviews automatically once you point it at a repo—"no setup for developers." This is the killer app that actually replaces junior dev work, which means consultants need a defensive story for clients asking "do I still need to hire?"
 
 ## Updates
-- **Claude adds personal finance capabilities** (201 points, 195 comments on HN): Claude now has built-in personal finance features, expanding beyond coding/text into domain-specific tooling—relevant for consultants pitching vertical-specific AI solutions.
-- **Google launches Gemini 4 Live with proactive video mode** (@gigaqian on TikTok): New video-first interaction model from Google, escalating the multimodal AI race and creating a new adoption conversation for SMBs focused on customer-facing applications.
-- **Claude Code now ships with integrated PR review automation** (Boris Cherny, Threads): Zero-setup automated code review is now a standard feature, lowering the barrier for teams to integrate AI into existing CI/CD pipelines without engineering overhead.
+- **Claude Code + Repository Integration Live**: Boris Cherny announced Claude Code now auto-runs on every new PR when admins enable it in settings—no developer setup required, turning code review into a background service rather than a workflow step.
+- **Mistral Vibe Released**: Mistral shipped "Vibe," a coding agent purpose-built for large codebases (165 points on HN), competing directly with Claude Code and Cursor for the developer AI market.
+- **OpenAI MCP Filesystem Tools (mcpfs) Announced**: OpenAI released MCP Filesystem Tools on GitHub, expanding the Model Context Protocol ecosystem—this is infrastructure for building stateful, context-aware agents that consultants will need to understand to sell integrations.
 
 ## Hacker News Today
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) — 814 pts &middot; [429 comments](https://news.ycombinator.com/item?id=50754860)
-- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble) — 344 pts &middot; [315 comments](https://news.ycombinator.com/item?id=50756365)
-- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) — 316 pts &middot; [60 comments](https://news.ycombinator.com/item?id=50758376)
-- [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) — 207 pts &middot; [117 comments](https://news.ycombinator.com/item?id=50760716)
-- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude) — 201 pts &middot; [195 comments](https://news.ycombinator.com/item?id=50754549)
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) — 128 pts &middot; [54 comments](https://news.ycombinator.com/item?id=50764475)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — 786 pts &middot; [403 comments](https://news.ycombinator.com/item?id=50768834)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — 376 pts &middot; [345 comments](https://news.ycombinator.com/item?id=50775641)
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) — 339 pts &middot; [117 comments](https://news.ycombinator.com/item?id=50767789)
+- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) — 251 pts &middot; [155 comments](https://news.ycombinator.com/item?id=50769342)
+- [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) — 238 pts &middot; [51 comments](https://news.ycombinator.com/item?id=50767519)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) — 165 pts &middot; [58 comments](https://news.ycombinator.com/item?id=50774578)
+- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) — 147 pts &middot; [75 comments](https://news.ycombinator.com/item?id=50773686)
+- [OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026) — 97 pts &middot; [1 comments](https://news.ycombinator.com/item?id=50769076)
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) — 87 pts &middot; [3 comments](https://news.ycombinator.com/item?id=50775658)
+- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) — 85 pts &middot; [46 comments](https://news.ycombinator.com/item?id=50773105)
 
 ## On Threads
 **@boris_cherny** — Oct 16
@@ -29,61 +33,53 @@ OpenAI's capital raising struggles are reshaping the AI startup landscape faster
 [View on Threads](https://www.threads.com/@boris_cherny/post/DekKPCvGbnM)
 
 ## New YouTube Videos
-- [Fireship] "I tried Amazon's new open-weight model... can it beat China?" — posted 3h ago
-  https://www.youtube.com/watch?v=jB7dhzsucMs
+- [Matt Wolfe] "Did AI Just Break EVERYTHING??" — posted 5h ago
+  https://www.youtube.com/watch?v=MnpZBhxzFss
   No transcript available
 
-- [Greg Isenberg] "Startup Idea: Repair Agent that can see" — posted 2h ago
-  https://www.youtube.com/watch?v=L-vMIFI-GyI
+- [Matt Wolfe] "AI News: Did AI Just Break The Entire Internet?" — posted 23h ago
+  https://www.youtube.com/watch?v=vWbrjkqwXkQ
   No transcript available
 
-- [Greg Isenberg] "Startup Idea: AI Secret Shopper" — posted 5h ago
-  https://www.youtube.com/watch?v=bjdJ51vWMR0
+- [Greg Isenberg] "3 Ways to Build Voice Agents" — posted 2h ago
+  https://www.youtube.com/watch?v=-cYYlhQEg8Q
   No transcript available
 
-- [Dan Martell] "3 AI Tools to make $1M" — posted 5h ago
-  https://www.youtube.com/watch?v=W8yQlc83Eh8
+- [Greg Isenberg] "4 Steps to selling Voice Agents" — posted 5h ago
+  https://www.youtube.com/watch?v=MOhOTv1oG6o
   No transcript available
 
-- [Dan Martell] "Should you keep these tasks or delegate them?" — posted 23h ago
-  https://www.youtube.com/watch?v=UOJOvFRXkeE
+- [Greg Isenberg] "My Four-Question Framework for Voice Agents" — posted 23h ago
+  https://www.youtube.com/watch?v=yB_OegSxL2Q
   No transcript available
 
-- [Big Think] "How gaslighting actually works | Ramani Durvasula" — posted 3h ago
-  https://www.youtube.com/watch?v=lYHr5TjpVBE
+- [Dan Martell] "3 Prompts that find you money" — posted 5h ago
+  https://www.youtube.com/watch?v=og7Pdm7k0YM
   No transcript available
 
-- [Big Think] "We’re on the edge of the greatest discovery in history | Michelle Thaller, Brian Cox, David Kipping" — posted 6h ago
-  https://www.youtube.com/watch?v=kb3fTSKF96Q
+- [Dan Martell] "What Is A Man's Greatest Flex" — posted 23h ago
+  https://www.youtube.com/watch?v=_VC8gi9UBIw
   No transcript available
 
-- [Tim Ferriss] "Do Psychedelics and Meditation Kill Your Ambition?" — posted 6h ago
-  https://www.youtube.com/watch?v=aYvuhF-NlIA
+- [Tim Ferriss] "The Books I Give People After a Psychedelic Experience" — posted 6h ago
+  https://www.youtube.com/watch?v=mitQT2wUq7g
   No transcript available
 
-- [Tim Ferriss] "Jason Fried — The Case Against Planning, Gliding and Not Grinding, and 21 Days Without Complaining" — posted 20h ago
-  https://www.youtube.com/watch?v=oWYj4wkVgwE
+- [GaryVee] "Why creators and brands are scared to post..." — posted 2h ago
+  https://www.youtube.com/watch?v=5vAUnqauHU0
   No transcript available
 
-- [GaryVee] "Brand is the ULTIMATE moat in the AI era" — posted 2h ago
-  https://www.youtube.com/watch?v=wDWV2h4Qals
+- [GaryVee] "If you're under 50, it's not too late" — posted 4h ago
+  https://www.youtube.com/watch?v=vEy5Df1oyQQ
   No transcript available
 
-- [GaryVee] "The Next BIG Opportunity to Make Money Online" — posted 5h ago
-  https://www.youtube.com/watch?v=Tw4lcW3oNLQ
-  No transcript available
-
-- [GaryVee] "How to build an empire without being a jerk..." — posted 21h ago
-  https://www.youtube.com/watch?v=79YiGE8nyKU
-  No transcript available
-
-- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 2d ago
+- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 3d ago
   https://www.youtube.com/watch?v=H09zz0PMOIQ
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "Google just announced Gemini 4 Live. Its new proactive video mode let..."
-  https://www.tiktok.com/@gigaqian/video/7715235858089069838
+- [@gigaqian] "Would you run Qwen 4 on your own computer, with a third of it parked ..."
+  https://www.tiktok.com/@gigaqian/video/7715615270676466958
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -92,4 +88,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-04T19:59:19.130Z*
+*Daily Scrape — 2026-12-05T19:38:15.619Z*
