@@ -1,75 +1,71 @@
-# Daily Scrape — December 6, 2026
+# Daily Scrape — December 8, 2026
 
 ## Top Story
-Voice AI agents are becoming the new frontier for SMB service delivery—Greg Isenberg's dual-video focus on voice agent decision models and tech stack architecture signals this category is moving from experimental to production-ready. This matters because consultants positioning themselves as "AI integrators" need to understand voice represents a complete shift from text-based chatbots: different infrastructure, different UX patterns, and a new sales motion for client onboarding.
+The NSA is stepping into AI governance — a signal that U.S. government institutions are moving from debate to active intervention on AI safety and security. For consultants and SMB owners positioning AI services to enterprise clients, this means regulatory risk is no longer theoretical; it's a selling point for clients who need compliant, vetted AI implementations, and a potential headwind for those building unvetted solutions.
 
 ## What People Are Saying
-- Dan Martell's claim that "AI just killed Virtual Assistants" (title alone suggests real alarm in the contractor/VA space) contradicts the voice agent hype, signaling a potential market reshuffling where AI agents replace outsourced labor but *create* demand for integration specialists who can deploy them—the actual business shift isn't "VAs are dead" but "who builds and owns the agent?"
-- Hacker News builders are obsessed with *reliability in production* (551 upvotes for "Making Open-Source Models Reliable Research Assistants for Mathematicians") and *avoiding bad UX patterns* (419 upvotes for "LLM UI Smells and How to Avoid Them"), signaling that early-stage AI products are failing because they're either unreliable or confusing—the real consulting moat right now is operational rigor, not model selection.
-- Boris Cherny (Claude Code lead) posted on Threads that Claude Code can now run automated PR reviews via admin-enabled repo settings with zero developer setup required—this is a concrete shift toward *autonomous workflows that require no prompt engineering*, which changes how you pitch AI tooling to SMBs from "you'll need to learn prompting" to "this just works."
+- Hacker News is split on whether "AI skill" matters anymore (140 points, 133 comments on "Is AI 'Skill' Irrelevant?") — a live debate among builders about whether prompt engineering and tool selection are replacing deep technical expertise, directly relevant to SMBs deciding whether to hire AI specialists or buy pre-built solutions.
+- @gigaqian on TikTok raised the question of whether AI codebreaking research should require U.S. security clearance — signaling that AI capability boundaries (not just LLM chat) are entering policy conversations and may soon affect which tools consultants can legally recommend.
+- Dan Martell's dual focus on "ranking best AI use cases in business" and "GrokBot can run your whole business" reflects the market's hunger for concrete, narrow business applications over general-purpose AI hype — your audience's core selling motion.
 
 ## Updates
-- Google's Gemini API now supports mid-conversation system instruction updates, enabling more dynamic agent behavior without full session restarts—useful for teams building multi-step workflows that need to pivot context mid-execution.
-- Claude Code now supports automated PR review workflows triggered directly from repository settings (via Boris Cherny)—lowers the technical barrier for SMBs wanting to add AI-assisted code review without hiring a platform engineer.
-- OpenAI's CFO revealed the "$3B ad run rate" headline was annualized from a *single day's performance*, not sustainable run rate—important reality-check for consultants pitching OpenAI's growth trajectory to clients as proof of AI ROI.
+No major product launches or feature announcements in this window.
 
 ## Hacker News Today
-- [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 551 pts &middot; [198 comments](https://news.ycombinator.com/item?id=50784883)
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 419 pts &middot; [186 comments](https://news.ycombinator.com/item?id=50783703)
-- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) — 309 pts &middot; [117 comments](https://news.ycombinator.com/item?id=50778976)
-- [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268) — 262 pts &middot; [127 comments](https://news.ycombinator.com/item?id=50784182)
-- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) — 122 pts &middot; [80 comments](https://news.ycombinator.com/item?id=50779417)
-- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) — 104 pts &middot; [34 comments](https://news.ycombinator.com/item?id=50780294)
-- [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326) — 64 pts &middot; [23 comments](https://news.ycombinator.com/item?id=50785118)
-- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — 41 pts &middot; [10 comments](https://news.ycombinator.com/item?id=50785466)
+- [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html) — 236 pts &middot; [96 comments](https://news.ycombinator.com/item?id=50792109)
+- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) — 140 pts &middot; [133 comments](https://news.ycombinator.com/item?id=50796504)
 
 ## On Threads
-**@boris_cherny** — Oct 16
-
-> Admins turn it on in Claude Code settings and pick repos. From there, reviews run on every new PR, with no setup for developers.
-
-[View on Threads](https://www.threads.com/@boris_cherny/post/DekKPCvGbnM)
+_No new post pulled today._
 
 ## New YouTube Videos
-- [Greg Isenberg] "Upgrade your Voice Agents with Decision Models" — posted 5h ago
-  https://www.youtube.com/watch?v=ZlUt8FD-G9I
+- [Fireship] "PHP's biggest defender just rebuilt his life's work in Rust..." — posted 5h ago
+  https://www.youtube.com/watch?v=ICptdNWO4S0
   No transcript available
 
-- [Greg Isenberg] "The Voice AI Tech Stack Explained" — posted 23h ago
-  https://www.youtube.com/watch?v=spxFUe6mCTw
+- [Matt Wolfe] "This Robot Punches FOR YOU?!" — posted 9h ago
+  https://www.youtube.com/watch?v=F3-3L9NtaeY
   No transcript available
 
-- [Dan Martell] "AI just killed Virtual Assistants" — posted 5h ago
-  https://www.youtube.com/watch?v=dfhvdYvgV5k
+- [AI Explained] "The NSA Steps In, as US Govt Grasps Seriousness of AI" — posted 9h ago
+  https://www.youtube.com/watch?v=S402tNrNeg4
   No transcript available
 
-- [Dan Martell] "ADHD actually makes you more money (if you do this)" — posted 23h ago
-  https://www.youtube.com/watch?v=4nX-iRBfRf4
+- [Greg Isenberg] "How to go viral (without getting lucky)" — posted 8h ago
+  https://www.youtube.com/watch?v=_EoL9DN3Bx8
   No transcript available
 
-- [Tim Ferriss] "What Happens After an Awakening — A Zen Master’s Story" — posted 6h ago
-  https://www.youtube.com/watch?v=ogJBICsF31s
+- [Dan Martell] "Ranking the best use cases for AI in business" — posted 4h ago
+  https://www.youtube.com/watch?v=ngRlq-VJ_zY
   No transcript available
 
-- [GaryVee] "Out of content ideas? This is the best content strategy for you!" — posted 1h ago
-  https://www.youtube.com/watch?v=8l7fTTz1k4A
+- [Dan Martell] "GrokBot can run your whole business" — posted 10h ago
+  https://www.youtube.com/watch?v=H8ezCVwm-C4
   No transcript available
 
-- [GaryVee] "Hire for character. Train for skill" — posted 7h ago
-  https://www.youtube.com/watch?v=4JyIlNDzIEg
+- [Tim Ferriss] "What a Brain Injury Taught a Zen Master About Living" — posted 11h ago
+  https://www.youtube.com/watch?v=qDnY7TD5br8
   No transcript available
 
-- [GaryVee] "A live shopping idea for hair salons" — posted 20h ago
-  https://www.youtube.com/watch?v=DJuJvbaUOmw
+- [GaryVee] "Don't blame the algorithm" — posted 3h ago
+  https://www.youtube.com/watch?v=ojOk7NOm8bo
   No transcript available
 
-- [The Diary Of A CEO] "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest" — posted 4d ago
-  https://www.youtube.com/watch?v=H09zz0PMOIQ
+- [GaryVee] "Small accounts can still get seen" — posted 6h ago
+  https://www.youtube.com/watch?v=CGd1ktcJYWM
+  No transcript available
+
+- [The Diary Of A CEO] "HOW TO MAKE YOUR OWN LUCK" — posted 6h ago
+  https://www.youtube.com/watch?v=gLRs4ZThmnA
+  No transcript available
+
+- [The Diary Of A CEO] "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig" — posted 17h ago
+  https://www.youtube.com/watch?v=9UfsMYCzwuQ
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "December 5, 2026: China just collected samples from Kamoʻoalewa, a ti..."
-  https://www.tiktok.com/@gigaqian/video/7716007666878909709
+- [@gigaqian] "Should AI codebreaking research require a U.S. security clearance?  R..."
+  https://www.tiktok.com/@gigaqian/video/7716364284783086879
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -78,4 +74,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-06T19:35:03.101Z*
+*Daily Scrape — 2026-12-08T00:54:05.926Z*
