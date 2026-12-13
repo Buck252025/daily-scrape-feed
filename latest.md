@@ -1,41 +1,65 @@
-# Daily Scrape — December 12, 2026
+# Daily Scrape — December 13, 2026
 
 ## Top Story
-GPT-6.3 Astra has launched and is already reshaping the cost-performance equation in enterprise LLM adoption — it's matching Claude Fable 5.2's intelligence at ~4x lower cost per task (1243 HN points, 703 comments), while simultaneously the debate over open vs. closed LLMs is intensifying after Dario Amodei's TRACE Act proposal sparked 1885 HN points and 912 comments on whether Anthropic is trying to kill open-source competitors. For SMB AI integrators, this is the moment: pricing power just shifted dramatically, and regulatory risk around model openness is becoming a real sales conversation.
+OpenAI is making a hard pivot into mathematical proof-generation as a competitive moat. Three major mathematical conjectures (abc conjecture, Extended Riemann Hypothesis, Schanuel's conjecture) have been formally proven by OpenAI systems and verified in Lean, generating 500+ comments on Hacker News. This signals AI vendors are moving beyond chat interfaces into specialized, high-stakes domains where formal correctness matters—a playbook SMB consultants should watch for selling AI-as-verification-layer to industries requiring proof of work (legal, finance, engineering).
 
 ## What People Are Saying
-- The cost-to-capability gap is collapsing fast — Hacker News is already running detailed benchmarks showing GPT-6.3 Astra undercuts premium models by 4x while staying competitive on reasoning, which means SMB clients can now afford enterprise-grade inference without enterprise pricing.
-- Trust in AI guardrails is becoming a liability, not a feature — Claude's suspected DRM-detection shutdown (389 HN points) is being read as overly aggressive moderation, raising questions about whether commercial LLMs are becoming too constrained for real-world use cases that consultants need to solve.
-- Regulatory capture fears are real in the LLM space — the TRACE Act debate (912 comments) has consultants and builders worried about whether open-source LLM access will become legally risky or restricted, forcing migration to proprietary platforms.
+- Greg Isenberg is pushing "10x more ambitious" prompt engineering as the unlock for GPT-6.3 Astra capabilities—suggesting the narrative around current models is shifting from "what can it do by default" to "how aggressive can your use case thinking be."
+- Hacker News engagement on OpenAI's revenue slowdown (143 points, 126 comments) outpaced all mathematical proof announcements except abc conjecture, indicating skepticism that proof-generation translates to sustainable unit economics—a tension worth monitoring for pitch-resistant clients.
+- Dan Martell's rapid-fire "Should you trust AI to do these?" framing suggests the market is moving past binary adoption questions into task-level discrimination—where consultants can build value by auditing *which specific workflows* warrant AI delegation.
 
 ## Updates
-- GPT-6.3 Astra launched as OpenAI's new cost-leader offering, achieving near-Claude performance at significantly lower inference cost, reshaping RFP economics for mid-market AI adoption.
-- PostHog disclosed a security incident (112 HN points) and published their response, relevant to consultants deploying analytics and monitoring for AI integrations.
-- Cosmopolitan v5.0 released on GitHub, a low-level systems tool that some AI ops teams use for polyglot containerization and deployment.
+- Claude Ultra Plan pricing adjusted to 10x Pro cost (58 points, 61 comments on HN), signaling Anthropic's tier compression amid competition—relevant for cost-justification arguments to SMB clients locked into Claude workflows.
+- Greg Isenberg released three separate guides on GPT-6.3 Astra (ambition, prompting, capability claims), indicating aggressive creator-led go-to-market by OpenAI ecosystem—a signal that content-first positioning is table-stakes for AI service sellers.
 
 ## Hacker News Today
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — 1885 pts &middot; [912 comments](https://news.ycombinator.com/item?id=50852005)
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 1243 pts &middot; [703 comments](https://news.ycombinator.com/item?id=50857431)
-- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) — 389 pts &middot; [288 comments](https://news.ycombinator.com/item?id=50855390)
-- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) — 316 pts &middot; [134 comments](https://news.ycombinator.com/item?id=50859326)
-- [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372) — 188 pts &middot; [39 comments](https://news.ycombinator.com/item?id=50855968)
-- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) — 184 pts &middot; [39 comments](https://news.ycombinator.com/item?id=50860580)
-- [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) — 112 pts &middot; [71 comments](https://news.ycombinator.com/item?id=50860362)
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 501 pts &middot; [481 comments](https://news.ycombinator.com/item?id=50867875)
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) — 207 pts &middot; [124 comments](https://news.ycombinator.com/item?id=50870672)
+- [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) — 143 pts &middot; [126 comments](https://news.ycombinator.com/item?id=50869544)
+- [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) — 112 pts &middot; [69 comments](https://news.ycombinator.com/item?id=50869920)
+- [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) — 58 pts &middot; [61 comments](https://news.ycombinator.com/item?id=50869666)
+- [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds) — 49 pts &middot; [12 comments](https://news.ycombinator.com/item?id=50870327)
+- [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) — 47 pts &middot; [18 comments](https://news.ycombinator.com/item?id=50869673)
+- [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) — 42 pts &middot; [14 comments](https://news.ycombinator.com/item?id=50870425)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Fireship] "The company that guards your secrets just lost its own..." — posted 11h ago
-  https://www.youtube.com/watch?v=JQ9DVTD6fGw
+- [Greg Isenberg] "Be 10x more ambitious to get the most out of GPT-6.3 Astra" — posted 4h ago
+  https://www.youtube.com/watch?v=pndtetTCyR0
   No transcript available
 
-- [Matt Wolfe] "This is blowing my mind (GPT-6.3 Astra)" — posted 3h ago
-  https://www.youtube.com/watch?v=-HajZWdnZ-s
+- [Greg Isenberg] "How to prompt GPT-6.3 Astra" — posted 7h ago
+  https://www.youtube.com/watch?v=XJZS1CBMNjE
   No transcript available
 
-- [Matt Wolfe] "AI News: 5 Things That Blew My Mind This Week" — posted 8h ago
-  https://www.youtube.com/watch?v=4jnAd8OTUCg
+- [Greg Isenberg] "GPT-6.3 Astra is Unbelievable" — posted 23h ago
+  https://www.youtube.com/watch?v=Y5j_E1g_5r8
+  No transcript available
+
+- [Dan Martell] "I don't tolerate gossip in any of my companies" — posted 6h ago
+  https://www.youtube.com/watch?v=GRhVynaU86I
+  No transcript available
+
+- [Dan Martell] "Should you trust AI to do these? (rapid fire)" — posted 12h ago
+  https://www.youtube.com/watch?v=Myo0ThAlNFA
+  No transcript available
+
+- [Tim Ferriss] "If Planning Your Life Stresses You Out, Watch This" — posted 13h ago
+  https://www.youtube.com/watch?v=3hQ5zPZHt0I
+  No transcript available
+
+- [GaryVee] "How to Market a Secondhand Clothing Store on Social Media" — posted 7h ago
+  https://www.youtube.com/watch?v=LKdzQiP6baw
+  No transcript available
+
+- [GaryVee] "Can You Start a Side Hustle Without Taking Risks?" — posted 11h ago
+  https://www.youtube.com/watch?v=p7xXS40x_tk
+  No transcript available
+
+- [The Diary Of A CEO] "AJ AND FURY FOUGHT FOR A ROLEX?!" — posted 2d ago
+  https://www.youtube.com/watch?v=oGv_Taypfro
   No transcript available
 
 ## Latest on TikTok
@@ -49,4 +73,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-12T04:40:08.045Z*
+*Daily Scrape — 2026-12-13T03:25:19.394Z*
