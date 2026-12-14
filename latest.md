@@ -1,64 +1,42 @@
-# Daily Scrape — December 13, 2026
+# Daily Scrape — December 14, 2026
 
 ## Top Story
-OpenAI is making a hard pivot into mathematical proof-generation as a competitive moat. Three major mathematical conjectures (abc conjecture, Extended Riemann Hypothesis, Schanuel's conjecture) have been formally proven by OpenAI systems and verified in Lean, generating 500+ comments on Hacker News. This signals AI vendors are moving beyond chat interfaces into specialized, high-stakes domains where formal correctness matters—a playbook SMB consultants should watch for selling AI-as-verification-layer to industries requiring proof of work (legal, finance, engineering).
+The scale of LLM output is now outpacing human internet creation—according to Hacker News discussion around research from Sid.ai, AI is generating the equivalent of the entire public internet every 15 days (358 points, 241 comments). This matters to SMB owners and consultants because it signals a fundamental shift: AI is no longer a tool *supplementing* human work—it's becoming the dominant content and knowledge generation layer, forcing a strategic choice between competing with AI-generated output or leveraging it as an unfair advantage.
 
 ## What People Are Saying
-- Greg Isenberg is pushing "10x more ambitious" prompt engineering as the unlock for GPT-6.3 Astra capabilities—suggesting the narrative around current models is shifting from "what can it do by default" to "how aggressive can your use case thinking be."
-- Hacker News engagement on OpenAI's revenue slowdown (143 points, 126 comments) outpaced all mathematical proof announcements except abc conjecture, indicating skepticism that proof-generation translates to sustainable unit economics—a tension worth monitoring for pitch-resistant clients.
-- Dan Martell's rapid-fire "Should you trust AI to do these?" framing suggests the market is moving past binary adoption questions into task-level discrimination—where consultants can build value by auditing *which specific workflows* warrant AI delegation.
+- Greg Isenberg's latest video frames non-AI industries as the last frontier: "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage"—suggesting that consultants and integrators should be targeting legacy sectors where AI adoption is still nascent and competitive pressure is lowest.
+- Dan Martell posted two complementary angles on AI's limits—"3 skills AI can't replace" and "AI can do pretty much everything, except THIS"—indicating the conversation among creators has shifted from "can AI do X?" to identifying and monetizing the narrow slice of human work that remains defensible.
+- The Hacker News discussion on "AI is writing the equivalent of the public internet every 15 days" attracted 241 comments, suggesting deep engagement on the practical implications—consultants should expect this stat to become table-stakes in client conversations about content strategy and competitive positioning.
 
 ## Updates
-- Claude Ultra Plan pricing adjusted to 10x Pro cost (58 points, 61 comments on HN), signaling Anthropic's tier compression amid competition—relevant for cost-justification arguments to SMB clients locked into Claude workflows.
-- Greg Isenberg released three separate guides on GPT-6.3 Astra (ambition, prompting, capability claims), indicating aggressive creator-led go-to-market by OpenAI ecosystem—a signal that content-first positioning is table-stakes for AI service sellers.
+No major updates in this window.
 
 ## Hacker News Today
-- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 501 pts &middot; [481 comments](https://news.ycombinator.com/item?id=50867875)
-- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) — 207 pts &middot; [124 comments](https://news.ycombinator.com/item?id=50870672)
-- [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) — 143 pts &middot; [126 comments](https://news.ycombinator.com/item?id=50869544)
-- [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) — 112 pts &middot; [69 comments](https://news.ycombinator.com/item?id=50869920)
-- [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) — 58 pts &middot; [61 comments](https://news.ycombinator.com/item?id=50869666)
-- [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds) — 49 pts &middot; [12 comments](https://news.ycombinator.com/item?id=50870327)
-- [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) — 47 pts &middot; [18 comments](https://news.ycombinator.com/item?id=50869673)
-- [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) — 42 pts &middot; [14 comments](https://news.ycombinator.com/item?id=50870425)
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — 358 pts &middot; [241 comments](https://news.ycombinator.com/item?id=50879862)
+- [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/) — 165 pts &middot; [36 comments](https://news.ycombinator.com/item?id=50882876)
+- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) — 121 pts &middot; [48 comments](https://news.ycombinator.com/item?id=50881180)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Greg Isenberg] "Be 10x more ambitious to get the most out of GPT-6.3 Astra" — posted 4h ago
-  https://www.youtube.com/watch?v=pndtetTCyR0
+- [Greg Isenberg] "Using GPT-6.3 Astra in Non-AI Industries is a huge unfair advantage" — posted 2h ago
+  https://www.youtube.com/watch?v=q8YutiAs964
   No transcript available
 
-- [Greg Isenberg] "How to prompt GPT-6.3 Astra" — posted 7h ago
-  https://www.youtube.com/watch?v=XJZS1CBMNjE
+- [Dan Martell] "3 skills AI cant replace" — posted 6h ago
+  https://www.youtube.com/watch?v=tFVd1m4uIhc
   No transcript available
 
-- [Greg Isenberg] "GPT-6.3 Astra is Unbelievable" — posted 23h ago
-  https://www.youtube.com/watch?v=Y5j_E1g_5r8
+- [Dan Martell] "AI can do pretty much everything, except THIS" — posted 12h ago
+  https://www.youtube.com/watch?v=bw2MTx62aBc
   No transcript available
 
-- [Dan Martell] "I don't tolerate gossip in any of my companies" — posted 6h ago
-  https://www.youtube.com/watch?v=GRhVynaU86I
+- [Tim Ferriss] "How To (Actually) Give Advice — Jason Fried" — posted 13h ago
+  https://www.youtube.com/watch?v=3WkSbzKkFpU
   No transcript available
 
-- [Dan Martell] "Should you trust AI to do these? (rapid fire)" — posted 12h ago
-  https://www.youtube.com/watch?v=Myo0ThAlNFA
-  No transcript available
-
-- [Tim Ferriss] "If Planning Your Life Stresses You Out, Watch This" — posted 13h ago
-  https://www.youtube.com/watch?v=3hQ5zPZHt0I
-  No transcript available
-
-- [GaryVee] "How to Market a Secondhand Clothing Store on Social Media" — posted 7h ago
-  https://www.youtube.com/watch?v=LKdzQiP6baw
-  No transcript available
-
-- [GaryVee] "Can You Start a Side Hustle Without Taking Risks?" — posted 11h ago
-  https://www.youtube.com/watch?v=p7xXS40x_tk
-  No transcript available
-
-- [The Diary Of A CEO] "AJ AND FURY FOUGHT FOR A ROLEX?!" — posted 2d ago
+- [The Diary Of A CEO] "AJ AND FURY FOUGHT FOR A ROLEX?!" — posted 3d ago
   https://www.youtube.com/watch?v=oGv_Taypfro
   No transcript available
 
@@ -73,4 +51,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-13T03:25:19.394Z*
+*Daily Scrape — 2026-12-14T02:46:20.466Z*
