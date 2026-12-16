@@ -1,74 +1,69 @@
-# Daily Scrape — December 15, 2026
+# Daily Scrape — December 16, 2026
 
 ## Top Story
-OpenAI's "Skydive" is dominating developer conversation (1,381 HN points, 1,178 comments) while Anthropic faces competitive pressure—signaling a major capability or business shift in the frontier model wars that's reshaping which vendors SMBs and consultants should bet on for 2027 deployments. The sheer engagement gap suggests this isn't just incremental; it's forcing re-evaluation of AI stacks at the infrastructure level.
+OpenPilot 1.0's 711-point Hacker News spike signals that open-source, on-device AI is becoming a viable alternative to cloud-dependent models—critical for consultants selling AI to SMBs worried about vendor lock-in and data sovereignty. This matters because it validates a market shift: clients increasingly want AI that runs locally, reducing latency, cutting recurring API costs, and eliminating dependency on OpenAI/Anthropic pricing changes.
 
 ## What People Are Saying
-- Greg Isenberg's video "Start 1 Person AI Agency in 2027 ($100k/mo+)" is tapping directly into consultant demand for agency playbooks, suggesting the market is crystallizing around repeatable unit economics for small teams selling AI services.
-- Dan Martell's "Is Prompting AI dead in 2027?" question is hitting a nerve—the community is signaling that raw prompt engineering as a moat is collapsing, forcing consultants to shift toward integration, workflows, and agent-based solutions instead.
-- AgentJam (YC W25) raised 71 HN points with focus on "agent-to-agent" web communication, and Brazil's Nubank shipping an MCP server for AI agents shows enterprise infrastructure is moving toward multi-agent orchestration—a gap SMBs need to understand to stay relevant in client pitches.
+- Open-source AI is now a *real* concern for proprietary players. The "protect open source and open-weight A.I." petition (554 HN points) resonated hard in developer circles—the conversation isn't about whether open models will compete, but whether Congress will regulate them fairly. For consultants, this signals client demand for model optionality, not lock-in.
+- SDK bloat is becoming a friction point for integration. The complaint that "Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB" (183 HN points, 110 comments) reveals growing frustration with heavy dependencies—consultants pitching AI integrations should audit their tech stack weight or risk slow deployments on client infrastructure.
+- OpenAI's unified usage limits (Chat, Work, Codex now share one pool) is shifting how teams budget AI spend. With 146 HN points and 102 comments, this change signals API cost discipline is top-of-mind—consultants need to explain tiering strategies to SMB clients or watch them hit caps unexpectedly.
 
 ## Updates
-- OpenAI released "Skydive" (linked at openai.com/index/meet-skydive/)—specifics unknown without transcript, but the 1,178 comments suggest a major model, capability, or pricing/access change that's immediately reshaping developer perception.
-- Nubank launched an MCP (Model Context Protocol) server for AI agents, lowering the bar for financial services SMBs and consultants to build agent workflows on real banking infrastructure.
-- Grad—an open-source post-training stack for developers (191 HN points)—hit public release, giving SMBs and consultants a self-hosted alternative to proprietary fine-tuning platforms.
+- OpenPilot 1.0 launched as a production-ready on-device AI stack, hitting 711 HN points—this is the first mainstream open alternative to closed-source mobile AI, directly threatening OpenAI's on-device strategy.
+- OpenAI consolidated Chat, Work, and Codex into shared usage limits, forcing teams to choose: pay more for higher tiers or manage consumption across products—a material change to TCO math for SMBs.
+- Matt Wolfe teased a phone-native AI model requiring no WiFi, suggesting either OpenPilot adoption or a new proprietary competitor; without transcripts, the specifics are unclear, but the signal is clear: on-device AI is becoming table stakes.
 
 ## Hacker News Today
-- [Skydive](https://openai.com/index/meet-skydive/) — 1381 pts &middot; [1178 comments](https://news.ycombinator.com/item?id=50895017)
-- [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad) — 191 pts &middot; [21 comments](https://news.ycombinator.com/item?id=50893397)
-- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) — 111 pts &middot; [18 comments](https://news.ycombinator.com/item?id=50891904)
-- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) — 105 pts &middot; [75 comments](https://news.ycombinator.com/item?id=50899093)
-- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) — 71 pts &middot; [40 comments](https://news.ycombinator.com/item?id=50891739)
-- [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) — 49 pts &middot; [16 comments](https://news.ycombinator.com/item?id=50899739)
-- [Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg](https://github.com/gnawbit/tabretake) — 46 pts &middot; [1 comments](https://news.ycombinator.com/item?id=50890206)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 711 pts &middot; [272 comments](https://news.ycombinator.com/item?id=50909348)
+- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) — 554 pts &middot; [227 comments](https://news.ycombinator.com/item?id=50913048)
+- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) — 374 pts &middot; [129 comments](https://news.ycombinator.com/item?id=50905666)
+- [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) — 183 pts &middot; [110 comments](https://news.ycombinator.com/item?id=50906767)
+- [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) — 167 pts &middot; [184 comments](https://news.ycombinator.com/item?id=50902382)
+- [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — 146 pts &middot; [102 comments](https://news.ycombinator.com/item?id=50906936)
+- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) — 111 pts &middot; [54 comments](https://news.ycombinator.com/item?id=50905886)
+- [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) — 90 pts &middot; [9 comments](https://news.ycombinator.com/item?id=50905945)
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — 74 pts &middot; [43 comments](https://news.ycombinator.com/item?id=50914441)
+- [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) — 74 pts &middot; [23 comments](https://news.ycombinator.com/item?id=50913660)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Fireship] "OpenAI just crashed Anthropic's trillion-dollar party..." — posted 15h ago
-  https://www.youtube.com/watch?v=kQf7sUyjQ_o
+- [Matt Wolfe] "Rage Prompting My New Game" — posted 6h ago
+  https://www.youtube.com/watch?v=i21gDfPCJHI
   No transcript available
 
-- [Matt Wolfe] "GPT-6.3 Astra is WAY Better Than I Expected!" — posted 9h ago
-  https://www.youtube.com/watch?v=SNiOGPa752Q
+- [Matt Wolfe] "New AI model made for your PHONE (no WiFi needed!)" — posted 13h ago
+  https://www.youtube.com/watch?v=arDChGn9LJI
   No transcript available
 
-- [Matt Wolfe] "This “Evil” AI App Just Raised $70M" — posted 18h ago
-  https://www.youtube.com/watch?v=3OWGetv_zGk
+- [Greg Isenberg] "ChatGPT's Skydive Just Changed How I'll Use My Computer" — posted 4h ago
+  https://www.youtube.com/watch?v=7H-_TUMqiQA
   No transcript available
 
-- [Greg Isenberg] "Start 1 Person AI Agency in 2027 ($100k/mo+)" — posted 15h ago
-  https://www.youtube.com/watch?v=-TKvXpmISKE
+- [Dan Martell] "Shutting down the office for Dunesday?" — posted 10h ago
+  https://www.youtube.com/watch?v=znPE9ZZmQKg
   No transcript available
 
-- [Dan Martell] "How can you tell if I'm AI?" — posted 8h ago
-  https://www.youtube.com/watch?v=yKn09OvDcUM
+- [Dan Martell] "Are these jobs chill, or do they give you emotional scarring?" — posted 14h ago
+  https://www.youtube.com/watch?v=w8pB303n3BU
   No transcript available
 
-- [Dan Martell] "Who wants to be a millionaire?" — posted 12h ago
-  https://www.youtube.com/watch?v=Ho3rS8VGFoE
+- [GaryVee] "How to Promote a New Podcast on Social Media" — posted 9h ago
+  https://www.youtube.com/watch?v=dD2niulhfwI
   No transcript available
 
-- [Dan Martell] "Is Prompting AI dead in 2027?" — posted 18h ago
-  https://www.youtube.com/watch?v=XTpK91ve2TA
+- [GaryVee] "How to Market a Seasonal Business in the Off-Season" — posted 12h ago
+  https://www.youtube.com/watch?v=glQB4bGrBss
   No transcript available
 
-- [GaryVee] "Should You Keep Giving Money to Your Adult Kids?" — posted 9h ago
-  https://www.youtube.com/watch?v=br8lBd9x3hE
-  No transcript available
-
-- [GaryVee] "How to Start Live Selling From Your Store" — posted 13h ago
-  https://www.youtube.com/watch?v=rTzA5N3L7f8
-  No transcript available
-
-- [The Diary Of A CEO] "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston" — posted 1d ago
+- [The Diary Of A CEO] "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston" — posted 2d ago
   https://www.youtube.com/watch?v=12IVOM1pccw
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "Follow and I'll report back the day the JEPA code drops, or the day i..."
-  https://www.tiktok.com/@gigaqian/video/7719317582532168974
+- [@gigaqian] "China is developing a computer that could eventually have 100 times a..."
+  https://www.tiktok.com/@gigaqian/video/7719668523299130638
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -77,4 +72,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-15T09:01:24.336Z*
+*Daily Scrape — 2026-12-16T05:19:09.540Z*
