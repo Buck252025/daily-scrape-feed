@@ -1,81 +1,85 @@
-# Daily Scrape — December 17, 2026
+# Daily Scrape — December 18, 2026
 
 ## Top Story
-Claude output fatigue is real and hitting the builder community hard. The Hacker News post "I don't want your goddamn Claude output" (1,725 points, 776 comments) signals that despite Claude's dominance in AI integration workflows, there's growing friction around over-reliance on a single model's style and limitations. For consultants selling AI services, this means the narrative is shifting from "which LLM is best" to "how do we orchestrate multiple models intelligently"—a more sophisticated (and defensible) positioning that clients actually need.
+Computer use and agentic AI are moving from demo to practical deployment. Matt Wolfe's "ChatGPT Controlled My Computer With a Finger Snap" and Greg Isenberg's content on "ChatGPT's Skydive vs Computer Use" signal that hands-on AI automation is now accessible enough for creators to showcase—and your clients are asking about it. This matters because SMB owners and consultants are moving past "what can AI do?" to "how do I deploy this in my workflow today?"
 
 ## What People Are Saying
-- The Claude saturation complaint isn't just noise—776 comments on HN suggest real pain around Claude's specific output patterns becoming a bottleneck in AI workflows, indicating builders are actively looking for model diversity and control in their stacks.
-- Greg Isenberg's video "Self-Running AI Businesses Are Here with Grok Bot" and GaryVee's "This Is the Easiest Era to Build a Business and You're Wasting It" converge on the same message: autonomous AI systems are ready now, but most people aren't executing—positioning AI adoption as an urgency play rather than a future bet.
-- Matt Wolfe's consecutive drops ("ChatGPT Just Changed How I Use My Computer" + "Let's See What AI Can Do Today") suggest the creator ecosystem is hunting for fresh, concrete use cases daily—a signal that generic "AI for productivity" content is dead and specificity is now the content moat.
+- Greg Isenberg is positioning AI agents as a business-running tool, not just a productivity hack—his "Here's how Grok Bot runs my business" and "My Grok Bot finds me Business Ideas 24/7" framing suggests builders are treating autonomous bots as co-workers, not toys. This signals demand for integration frameworks that go beyond one-off automations.
+- Anthropic's "Claude Conjectures" (651 HN points, 387 comments) is driving technical conversation about what frontier models can reason about, but the engagement suggests builders care less about theory and more about whether this translates to better tool outputs for their use cases.
+- @gigaqian's viral TikTok about a Stanford student using AI to "unshred the Epstein files" is hitting the awareness layer hard—it's the kind of "AI can do what?" moment that drives SMB adoption curiosity, even if the actual business applicability is niche.
 
 ## Updates
-- Mistral released Mistral 5 Flash and Nano with 1M context windows (164 HN points), offering a credible Claude/GPT alternative with extended context at scale—directly addressable in competitive positioning for SMB tool builders.
-- OpenCode ditched Electron for native Rust, achieving 100x speed improvement and 40 MB RAM footprint (354 HN points), proving that AI tooling UX demands are forcing infrastructure modernization—relevant for consultants advising on build-vs-buy decisions.
-- An 80-year-old built a "wisdom playground with AI" (444 HN points, 125 comments), which signals that no-code/low-code AI is democratized enough that age/technical background is no longer a barrier—a powerful narrative for selling AI services to non-technical SMB owners.
+- OpenAI released GPT‑Live‑1.2 with full-duplex video (132 HN points), enabling real-time video interaction—relevant for consultants pitching real-time customer service or accessibility tools.
+- Google announced Gemini Helium (98 HN points, 58 comments), expanding the Gemini model family—watch for pricing and integration changes that could shift your stack recommendations.
+- An open-source Go alternative to OpenAI Skydive launched (~30 MB, 219 HN points)—signals that computer-use and automation capabilities are being commoditized fast, narrowing the moat on proprietary solutions.
 
 ## Hacker News Today
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) — 1725 pts &middot; [776 comments](https://news.ycombinator.com/item?id=50927814)
-- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) — 444 pts &middot; [125 comments](https://news.ycombinator.com/item?id=50927560)
-- [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0) — 354 pts &middot; [176 comments](https://news.ycombinator.com/item?id=50936753)
-- [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) — 173 pts &middot; [125 comments](https://news.ycombinator.com/item?id=50924467)
-- [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) — 164 pts &middot; [47 comments](https://news.ycombinator.com/item?id=50937919)
-- [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9) — 70 pts &middot; [16 comments](https://news.ycombinator.com/item?id=50937027)
+- [Claude Conjectures](https://www.anthropic.com/conjectures) — 651 pts &middot; [387 comments](https://news.ycombinator.com/item?id=50938868)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) — 219 pts &middot; [102 comments](https://news.ycombinator.com/item?id=50947359)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 132 pts &middot; [34 comments](https://news.ycombinator.com/item?id=50953208)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — 109 pts &middot; [49 comments](https://news.ycombinator.com/item?id=50953345)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — 98 pts &middot; [58 comments](https://news.ycombinator.com/item?id=50953587)
+- [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/) — 41 pts &middot; [66 comments](https://news.ycombinator.com/item?id=50948607)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Fireship] "Jensen's worst month just got even worse..." — posted 20h ago
-  https://www.youtube.com/watch?v=gDui2Yjezmo
+- [Matt Wolfe] "ChatGPT Controlled My Computer With a Finger Snap" — posted 19h ago
+  https://www.youtube.com/watch?v=gPHHwIfr_7Y
   No transcript available
 
-- [Matt Wolfe] "Let's See What AI Can Do Today" — posted 16h ago
-  https://www.youtube.com/watch?v=QOscc5DLlRQ
+- [AI Explained] "Astra-6.3, Model 7, and Hyper-Acceleration" — posted 22h ago
+  https://www.youtube.com/watch?v=7GZkLqD6qJg
   No transcript available
 
-- [Matt Wolfe] "ChatGPT Just Changed How I Use My Computer" — posted 21h ago
-  https://www.youtube.com/watch?v=LMPo_oh-T1U
+- [Greg Isenberg] "ChatGPT's Skydive vs Computer Use" — posted 14h ago
+  https://www.youtube.com/watch?v=v4Ze_BUV9xw
   No transcript available
 
-- [Greg Isenberg] "Self-Running AI Businesses Are Here with Grok Bot" — posted 19h ago
-  https://www.youtube.com/watch?v=14dHmsTnBpk
+- [Greg Isenberg] "My Grok Bot finds me Business Ideas 24/7" — posted 15h ago
+  https://www.youtube.com/watch?v=J5f6LL-drc0
   No transcript available
 
-- [Dan Martell] "How to sell to ANYONE" — posted 2h ago
-  https://www.youtube.com/watch?v=avTthCnRIbE
+- [Greg Isenberg] "Feeling behind on AI? You're probably ahead" — posted 22h ago
+  https://www.youtube.com/watch?v=0uwWzdWdaWg
   No transcript available
 
-- [Dan Martell] "AI Life Hacks" — posted 20h ago
-  https://www.youtube.com/watch?v=PeB2CwYsxBk
+- [Greg Isenberg] "Here's how Grok Bot runs my business" — posted 1d ago
+  https://www.youtube.com/watch?v=sQtye43eyTs
   No transcript available
 
-- [Tim Ferriss] "A Christmas Miracle! The Random Show's Lost Tapes" — posted 17h ago
-  https://www.youtube.com/watch?v=Qs0f2zT1_PU
+- [Dan Martell] "6 Christmas gifts under $100 to make you hyper productive" — posted 2h ago
+  https://www.youtube.com/watch?v=n8TE0ouhaAY
   No transcript available
 
-- [GaryVee] "This Is the Easiest Era to Build a Business and You're Wasting It" — posted 2h ago
-  https://www.youtube.com/watch?v=O_PHcRgBa28
+- [Dan Martell] "The $100M AI Stack" — posted 20h ago
+  https://www.youtube.com/watch?v=3uKyu2xw7Tk
   No transcript available
 
-- [GaryVee] "How often do you actually post content?" — posted 18h ago
-  https://www.youtube.com/watch?v=b8rP-sldZ3Q
+- [Big Think] "The most important question in physics | Sean Carroll, Jim Al-Khalili, Sara Walker, & more" — posted 3h ago
+  https://www.youtube.com/watch?v=4vUNqOeOVos
   No transcript available
 
-- [GaryVee] "This is how I "lost" $500 Million" — posted 23h ago
-  https://www.youtube.com/watch?v=PEF9Nol2hhU
+- [Tim Ferriss] "The Single-Day Treatment That Quieted My Anxiety for Months" — posted 3h ago
+  https://www.youtube.com/watch?v=CJogcBXLCnU
   No transcript available
 
-- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted just now
+- [GaryVee] "What to Look for When Hiring" — posted 11h ago
+  https://www.youtube.com/watch?v=kesWzIFAZHY
+  No transcript available
+
+- [GaryVee] "What to Do When Your Content Gets Low Views" — posted 23h ago
+  https://www.youtube.com/watch?v=LfKMpYLy2lg
+  No transcript available
+
+- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted 1d ago
   https://www.youtube.com/watch?v=S6FEHq0L6a0
   No transcript available
 
-- [The Diary Of A CEO] "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson" — posted 9h ago
-  https://www.youtube.com/watch?v=mdYvVIWqg_8
-  No transcript available
-
 ## Latest on TikTok
-- [@gigaqian] "For most of your life, investigating you was simply too expensive. Ar..."
-  https://www.tiktok.com/@gigaqian/video/7720053122256719134
+- [@gigaqian] "A 20-year-old Stanford student just used AI to unshred the Epstein fi..."
+  https://www.tiktok.com/@gigaqian/video/7720418335543807245
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -84,4 +88,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-17T17:23:55.363Z*
+*Daily Scrape — 2026-12-18T17:00:05.975Z*
