@@ -1,85 +1,76 @@
-# Daily Scrape — December 18, 2026
+# Daily Scrape — December 19, 2026
 
 ## Top Story
-Computer use and agentic AI are moving from demo to practical deployment. Matt Wolfe's "ChatGPT Controlled My Computer With a Finger Snap" and Greg Isenberg's content on "ChatGPT's Skydive vs Computer Use" signal that hands-on AI automation is now accessible enough for creators to showcase—and your clients are asking about it. This matters because SMB owners and consultants are moving past "what can AI do?" to "how do I deploy this in my workflow today?"
+AI safety concerns are colliding with market pressure in a way that's forcing public reckoning. Former employees say OpenAI and Anthropic prioritized winning over safety (108 points, 95 comments on HN), signaling that the tension between move-fast-and-break-things culture and responsible AI deployment is now a mainstream conversation — not just a Reddit fringe concern. For consultants selling AI services, this means your clients will increasingly ask about safety/compliance posture as a differentiator.
 
 ## What People Are Saying
-- Greg Isenberg is positioning AI agents as a business-running tool, not just a productivity hack—his "Here's how Grok Bot runs my business" and "My Grok Bot finds me Business Ideas 24/7" framing suggests builders are treating autonomous bots as co-workers, not toys. This signals demand for integration frameworks that go beyond one-off automations.
-- Anthropic's "Claude Conjectures" (651 HN points, 387 comments) is driving technical conversation about what frontier models can reason about, but the engagement suggests builders care less about theory and more about whether this translates to better tool outputs for their use cases.
-- @gigaqian's viral TikTok about a Stanford student using AI to "unshred the Epstein files" is hitting the awareness layer hard—it's the kind of "AI can do what?" moment that drives SMB adoption curiosity, even if the actual business applicability is niche.
+- Greg Isenberg's latest videos show practitioners are actively testing AI's business impact ("Does your business get better with AI?" and "Grok Bot is scary good at marketing"), suggesting the question has shifted from "should we use AI?" to "which AI tools actually move the needle?" — a signal that adoption is maturing into ROI-focused evaluation.
+- Dan Martell is pushing the "stack your AI" narrative ("You need to STACK your AI"), framing AI integration not as single-tool replacement but as layered workflows — this resonates with the SMB reality that one tool rarely solves the whole problem.
+- @gigaqian on TikTok is surfacing a privacy/capability concern with GPT-6 Astra's ability to reconstruct written input, hinting that feature richness is outpacing transparency — a red flag consultants should flag to risk-conscious clients.
 
 ## Updates
-- OpenAI released GPT‑Live‑1.2 with full-duplex video (132 HN points), enabling real-time video interaction—relevant for consultants pitching real-time customer service or accessibility tools.
-- Google announced Gemini Helium (98 HN points, 58 comments), expanding the Gemini model family—watch for pricing and integration changes that could shift your stack recommendations.
-- An open-source Go alternative to OpenAI Skydive launched (~30 MB, 219 HN points)—signals that computer-use and automation capabilities are being commoditized fast, narrowing the moat on proprietary solutions.
+- No major product launches or feature announcements in this window with concrete details.
 
 ## Hacker News Today
-- [Claude Conjectures](https://www.anthropic.com/conjectures) — 651 pts &middot; [387 comments](https://news.ycombinator.com/item?id=50938868)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) — 219 pts &middot; [102 comments](https://news.ycombinator.com/item?id=50947359)
-- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 132 pts &middot; [34 comments](https://news.ycombinator.com/item?id=50953208)
-- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — 109 pts &middot; [49 comments](https://news.ycombinator.com/item?id=50953345)
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — 98 pts &middot; [58 comments](https://news.ycombinator.com/item?id=50953587)
-- [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/) — 41 pts &middot; [66 comments](https://news.ycombinator.com/item?id=50948607)
+- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) — 338 pts &middot; [173 comments](https://news.ycombinator.com/item?id=50961743)
+- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) — 328 pts &middot; [27 comments](https://news.ycombinator.com/item?id=50954980)
+- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) — 108 pts &middot; [95 comments](https://news.ycombinator.com/item?id=50964854)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Matt Wolfe] "ChatGPT Controlled My Computer With a Finger Snap" — posted 19h ago
-  https://www.youtube.com/watch?v=gPHHwIfr_7Y
+- [Fireship] "Computers have 11 years left to learn how to count..." — posted 23h ago
+  https://www.youtube.com/watch?v=I0wufgGa6VI
   No transcript available
 
-- [AI Explained] "Astra-6.3, Model 7, and Hyper-Acceleration" — posted 22h ago
-  https://www.youtube.com/watch?v=7GZkLqD6qJg
+- [Matt Wolfe] "This video actually fooled me…" — posted 2h ago
+  https://www.youtube.com/watch?v=xgPeFszRqwY
   No transcript available
 
-- [Greg Isenberg] "ChatGPT's Skydive vs Computer Use" — posted 14h ago
-  https://www.youtube.com/watch?v=v4Ze_BUV9xw
+- [Matt Wolfe] "AI News: We Got A Flood of New AI This Week!" — posted 21h ago
+  https://www.youtube.com/watch?v=shv234jzvXY
   No transcript available
 
-- [Greg Isenberg] "My Grok Bot finds me Business Ideas 24/7" — posted 15h ago
-  https://www.youtube.com/watch?v=J5f6LL-drc0
+- [Greg Isenberg] "Grok Bot is scary good at marketing" — posted 18h ago
+  https://www.youtube.com/watch?v=d-M1mV0rUmc
   No transcript available
 
-- [Greg Isenberg] "Feeling behind on AI? You're probably ahead" — posted 22h ago
-  https://www.youtube.com/watch?v=0uwWzdWdaWg
+- [Greg Isenberg] "Better cash flowing asset: real estate or micro businesses?" — posted 21h ago
+  https://www.youtube.com/watch?v=ZithiWI0IbM
   No transcript available
 
-- [Greg Isenberg] "Here's how Grok Bot runs my business" — posted 1d ago
-  https://www.youtube.com/watch?v=sQtye43eyTs
+- [Greg Isenberg] "Does your business get better with AI?" — posted 23h ago
+  https://www.youtube.com/watch?v=ei66ioxvD6s
   No transcript available
 
-- [Dan Martell] "6 Christmas gifts under $100 to make you hyper productive" — posted 2h ago
-  https://www.youtube.com/watch?v=n8TE0ouhaAY
+- [Dan Martell] "ADHD + ChatGPT Skydive will make you a weapon" — posted 1h ago
+  https://www.youtube.com/watch?v=ksgcaknECVY
   No transcript available
 
-- [Dan Martell] "The $100M AI Stack" — posted 20h ago
-  https://www.youtube.com/watch?v=3uKyu2xw7Tk
+- [Dan Martell] "Kings Club - Youth Program" — posted 2h ago
+  https://www.youtube.com/watch?v=PrqcePz7Sxs
   No transcript available
 
-- [Big Think] "The most important question in physics | Sean Carroll, Jim Al-Khalili, Sara Walker, & more" — posted 3h ago
-  https://www.youtube.com/watch?v=4vUNqOeOVos
+- [Dan Martell] "You need to STACK your AI" — posted 19h ago
+  https://www.youtube.com/watch?v=Dj3c_7lEmJk
   No transcript available
 
-- [Tim Ferriss] "The Single-Day Treatment That Quieted My Anxiety for Months" — posted 3h ago
-  https://www.youtube.com/watch?v=CJogcBXLCnU
+- [Tim Ferriss] "Could We Stop Depression Before It Starts?" — posted 2h ago
+  https://www.youtube.com/watch?v=6MKGen-qvJE
   No transcript available
 
-- [GaryVee] "What to Look for When Hiring" — posted 11h ago
-  https://www.youtube.com/watch?v=kesWzIFAZHY
+- [Tim Ferriss] "Dr. Rhonda Patrick — Lowering Alzheimer’s Risk with Food, Supplements, Fasting, Exercise, and Sleep" — posted 15h ago
+  https://www.youtube.com/watch?v=0UyvAAqSKbY
   No transcript available
 
-- [GaryVee] "What to Do When Your Content Gets Low Views" — posted 23h ago
-  https://www.youtube.com/watch?v=LfKMpYLy2lg
-  No transcript available
-
-- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted 1d ago
+- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted 2d ago
   https://www.youtube.com/watch?v=S6FEHq0L6a0
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "A 20-year-old Stanford student just used AI to unshred the Epstein fi..."
-  https://www.tiktok.com/@gigaqian/video/7720418335543807245
+- [@gigaqian] "What can GPT-6 Astra do? Apparently, it can reconstruct what you writ..."
+  https://www.tiktok.com/@gigaqian/video/7720765777049095438
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -88,4 +79,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-18T17:00:05.975Z*
+*Daily Scrape — 2026-12-19T16:09:14.123Z*
