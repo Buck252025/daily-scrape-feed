@@ -1,70 +1,62 @@
-# Daily Scrape — December 19, 2026
+# Daily Scrape — December 20, 2026
 
 ## Top Story
-AI safety concerns are colliding with market pressure in a way that's forcing public reckoning. Former employees say OpenAI and Anthropic prioritized winning over safety (108 points, 95 comments on HN), signaling that the tension between move-fast-and-break-things culture and responsible AI deployment is now a mainstream conversation — not just a Reddit fringe concern. For consultants selling AI services, this means your clients will increasingly ask about safety/compliance posture as a differentiator.
+Claude's stricter safety guardrails are creating a business opportunity — and a backlash. Anthropic's latest model (Opus 5.5) is refusing "biology-adjacent" code work, sparking a coordinated pushback on Hacker News (1,684 upvotes on the refusal complaint alone, plus "Block Anthropic traffic," "Cancel Claude," and "Don't pay Claude API rates" posts all trending simultaneously). For SMB consultants selling AI integration, this signals two things: (1) the cost/benefit calculation of Claude vs. alternatives is shifting in real time, and (2) safety-by-design is becoming a sales friction point, not a feature.
 
 ## What People Are Saying
-- Greg Isenberg's latest videos show practitioners are actively testing AI's business impact ("Does your business get better with AI?" and "Grok Bot is scary good at marketing"), suggesting the question has shifted from "should we use AI?" to "which AI tools actually move the needle?" — a signal that adoption is maturing into ROI-focused evaluation.
-- Dan Martell is pushing the "stack your AI" narrative ("You need to STACK your AI"), framing AI integration not as single-tool replacement but as layered workflows — this resonates with the SMB reality that one tool rarely solves the whole problem.
-- @gigaqian on TikTok is surfacing a privacy/capability concern with GPT-6 Astra's ability to reconstruct written input, hinting that feature richness is outpacing transparency — a red flag consultants should flag to risk-conscious clients.
+- The developer community is actively organizing workarounds: "Don't pay Claude API rates" (904 points) and GitHub repos for blocking Anthropic crawlers are gaining traction, suggesting developers are exploring cheaper or less restricted alternatives like open-source models or competing APIs rather than absorbing higher costs + restrictions.
+- Safety guardrails are being weaponized as a consumer complaint, not accepted as legitimate policy — the "Claudnt" chatbot that refuses requests and "dumpclaude.com" landing page both treat Anthropic's safety stance as a punchline, indicating the dev community sees restriction as anti-features rather than pro-features.
+- Capability leaps are still happening in parallel: @gigaqian on TikTok is showing GPT-6 Astra's ability to reconstruct handwriting from images, suggesting the frontier AI race is accelerating even as Anthropic tightens constraints — a signal that "safer" doesn't mean "less capable" in the market's mind.
 
 ## Updates
-- No major product launches or feature announcements in this window with concrete details.
+- OpenAI published a formal proof of the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over ℚ (83 points on HN), demonstrating AI's ability to solve open mathematical problems — a credibility marker for AI-first consulting positioning.
+- Anthropic's Opus 5.5 is now blocking biology-related code requests, narrowing the use-case window for life sciences, biotech, and pharmaceutical consulting workflows.
 
 ## Hacker News Today
-- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) — 338 pts &middot; [173 comments](https://news.ycombinator.com/item?id=50961743)
-- [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) — 328 pts &middot; [27 comments](https://news.ycombinator.com/item?id=50954980)
-- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) — 108 pts &middot; [95 comments](https://news.ycombinator.com/item?id=50964854)
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1684 pts &middot; [502 comments](https://news.ycombinator.com/item?id=50968353)
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — 904 pts &middot; [406 comments](https://news.ycombinator.com/item?id=50971112)
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 806 pts &middot; [361 comments](https://news.ycombinator.com/item?id=50976255)
+- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) — 364 pts &middot; [66 comments](https://news.ycombinator.com/item?id=50972693)
+- [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) — 359 pts &middot; [194 comments](https://news.ycombinator.com/item?id=50975635)
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) — 335 pts &middot; [259 comments](https://news.ycombinator.com/item?id=50972208)
+- [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/) — 269 pts &middot; [63 comments](https://news.ycombinator.com/item?id=50970379)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — 231 pts &middot; [119 comments](https://news.ycombinator.com/item?id=50975131)
+- [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — 179 pts &middot; [21 comments](https://news.ycombinator.com/item?id=50967977)
+- [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026) — 83 pts &middot; [1 comments](https://news.ycombinator.com/item?id=50972351)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Fireship] "Computers have 11 years left to learn how to count..." — posted 23h ago
-  https://www.youtube.com/watch?v=I0wufgGa6VI
+- [Dan Martell] "How to 10x your output with AI" — posted 1h ago
+  https://www.youtube.com/watch?v=up_LbwvL07k
   No transcript available
 
-- [Matt Wolfe] "This video actually fooled me…" — posted 2h ago
-  https://www.youtube.com/watch?v=xgPeFszRqwY
+- [Dan Martell] "AI will replace these 3 jobs in 2027" — posted 19h ago
+  https://www.youtube.com/watch?v=y5JZQz9SqiI
   No transcript available
 
-- [Matt Wolfe] "AI News: We Got A Flood of New AI This Week!" — posted 21h ago
-  https://www.youtube.com/watch?v=shv234jzvXY
+- [Tim Ferriss] "Why Psychiatrists Are More Optimistic Than Ever" — posted 2h ago
+  https://www.youtube.com/watch?v=ik6DgIshP5w
   No transcript available
 
-- [Greg Isenberg] "Grok Bot is scary good at marketing" — posted 18h ago
-  https://www.youtube.com/watch?v=d-M1mV0rUmc
+- [GaryVee] "How to Handle Negative Comments on Your Content" — posted 1h ago
+  https://www.youtube.com/watch?v=B64cvwo-vNg
   No transcript available
 
-- [Greg Isenberg] "Better cash flowing asset: real estate or micro businesses?" — posted 21h ago
-  https://www.youtube.com/watch?v=ZithiWI0IbM
+- [GaryVee] "if only everybody understood this..." — posted 16h ago
+  https://www.youtube.com/watch?v=JQTll5d8IC8
   No transcript available
 
-- [Greg Isenberg] "Does your business get better with AI?" — posted 23h ago
-  https://www.youtube.com/watch?v=ei66ioxvD6s
+- [GaryVee] "I come back to this video when I lose hope..." — posted 20h ago
+  https://www.youtube.com/watch?v=aVg_GZS43us
   No transcript available
 
-- [Dan Martell] "ADHD + ChatGPT Skydive will make you a weapon" — posted 1h ago
-  https://www.youtube.com/watch?v=ksgcaknECVY
+- [GaryVee] "STOP keeping score..." — posted 23h ago
+  https://www.youtube.com/watch?v=WD7UOla-a2E
   No transcript available
 
-- [Dan Martell] "Kings Club - Youth Program" — posted 2h ago
-  https://www.youtube.com/watch?v=PrqcePz7Sxs
-  No transcript available
-
-- [Dan Martell] "You need to STACK your AI" — posted 19h ago
-  https://www.youtube.com/watch?v=Dj3c_7lEmJk
-  No transcript available
-
-- [Tim Ferriss] "Could We Stop Depression Before It Starts?" — posted 2h ago
-  https://www.youtube.com/watch?v=6MKGen-qvJE
-  No transcript available
-
-- [Tim Ferriss] "Dr. Rhonda Patrick — Lowering Alzheimer’s Risk with Food, Supplements, Fasting, Exercise, and Sleep" — posted 15h ago
-  https://www.youtube.com/watch?v=0UyvAAqSKbY
-  No transcript available
-
-- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted 2d ago
+- [The Diary Of A CEO] "DON'T MAKE THE SAME MISTAKES NEXT YEAR!" — posted 3d ago
   https://www.youtube.com/watch?v=S6FEHq0L6a0
   No transcript available
 
@@ -79,4 +71,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-19T16:09:14.123Z*
+*Daily Scrape — 2026-12-20T16:26:00.666Z*
