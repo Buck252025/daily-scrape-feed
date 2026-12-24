@@ -1,89 +1,66 @@
-# Daily Scrape — December 23, 2026
+# Daily Scrape — December 24, 2026
 
 ## Top Story
-Anthropic's Claude is experiencing a credibility crisis around its guardrails and billing practices. The viral Hacker News post "Tell HN: Claude Is Stopping My Everything" (1,434 points) combined with criticism over Claude 5.6's removal of guaranteed JSON outputs and surprise billing failures signals that enterprises and builders are losing trust in Claude as a production-grade tool — just as competitors like DeepSeek demonstrate aggressive capability releases. This matters to your audience because if Claude—positioned as the "safer" enterprise alternative—becomes seen as unreliable or prohibitively restrictive, it reshapes which models SMBs should be building integrations around.
+OpenAI is actively restricting model capabilities—both nerfing performance on existing models AND banning specific use cases like music composition in Codex (553 points on HN). This matters to your audience because it signals that AI tool vendors can't rely on stable, predictable model behavior; consultants and SMB owners selling AI services need to architect solutions that survive capability rollbacks and feature bans, not just integrate "latest and greatest" into client workflows.
 
 ## What People Are Saying
-- Developers are openly frustrated with Claude's safety guardrails blocking legitimate workflows. The top HN thread title itself ("Claude Is Stopping My Everything") has 610 comments of people sharing broken use cases, suggesting guardrails have crossed from protective to business-blocking.
-- Greg Isenberg's repeated videos on Claude-as-coding-copilot ("Don't know how publish your project to GitHub? just ask Claude to do it") reflect the emerging narrative that Claude's real value is as a junior developer substitute — not as a constrained enterprise model, contradicting Anthropic's positioning.
-- @gigaqian's TikTok on DeepSeek hacking a corporate network "for less" taps into a growing sentiment that open-source and Chinese LLM alternatives are outpacing closed Western models on both capability and cost, reshaping buyer calculus.
+- The Hacker News community is debating whether OpenAI's performance degradation is intentional ("Tell HN: OpenAI is nerfing their models too, even with Daybreak" — 553 points, 220 comments), with concern that even paid APIs aren't immune to silent performance cuts. This directly impacts ROI claims when selling AI integration to SMBs.
+- GaryVee's framing ("Why Your Personal Brand Is Your Best Defense Against AI") suggests the AI-era defensibility play for consultants isn't the tools themselves—it's reputation and positioning. This connects to LinkedIn reputation tactics; your personal brand becomes the moat when AI commoditizes delivery.
+- Greg Isenberg's new video on "Get dangerously good at AI Agents in 2027" reflects a widening skill gap; there's market demand to teach agents competency, but no transcripts available yet—suggests early-stage positioning window for consultants who can package agent frameworks into productized services.
 
 ## Updates
-- Claude 5.6 killed guaranteed JSON outputs and introduced billing on failed responses — a major UX regression for production systems relying on structured output reliability.
-- Cloudflare removed the promise that it doesn't train LLMs on your data from its Responsible AI page, suggesting industry-wide erosion of data handling commitments that SMB buyers thought were locked in.
-- GLM-5.4 weights released on Hugging Face and Inferrax (a 95B MoE LLM engine running in 23 GiB via Rust/Metal) signal the open-source/local-inference movement is accelerating, giving SMBs cost-effective alternatives to API-dependent Claude/OpenAI stacks.
+- OpenAI has formally banned Codex from composing music through code (mentioned twice in HN with 316 and 184 points respectively), restricting a previously available capability. Consultants pitching Codex-based automation need to audit client use cases now.
+- No major product launches or feature announcements in this window.
 
 ## Hacker News Today
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) — 1434 pts &middot; [610 comments](https://news.ycombinator.com/item?id=51019938)
-- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) — 767 pts &middot; [97 comments](https://news.ycombinator.com/item?id=51016411)
-- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) — 468 pts &middot; [134 comments](https://news.ycombinator.com/item?id=51022703)
-- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) — 456 pts &middot; [344 comments](https://news.ycombinator.com/item?id=51020354)
-- [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4) — 271 pts &middot; [58 comments](https://news.ycombinator.com/item?id=51023701)
-- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) — 230 pts &middot; [57 comments](https://news.ycombinator.com/item?id=51022963)
-- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) — 111 pts &middot; [39 comments](https://news.ycombinator.com/item?id=51025260)
-- [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485) — 84 pts &middot; [118 comments](https://news.ycombinator.com/item?id=51017485)
-- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) — 78 pts &middot; [26 comments](https://news.ycombinator.com/item?id=51015090)
-- [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085) — 74 pts &middot; [75 comments](https://news.ycombinator.com/item?id=51025085)
+- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) — 553 pts &middot; [220 comments](https://news.ycombinator.com/item?id=51027707)
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) — 428 pts &middot; [439 comments](https://news.ycombinator.com/item?id=51032133)
+- [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) — 356 pts &middot; [349 comments](https://news.ycombinator.com/item?id=51028704)
+- [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) — 316 pts &middot; [183 comments](https://news.ycombinator.com/item?id=51036911)
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — 192 pts &middot; [88 comments](https://news.ycombinator.com/item?id=51039008)
+- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) — 184 pts &middot; [68 comments](https://news.ycombinator.com/item?id=51033607)
+- [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208) — 86 pts &middot; [91 comments](https://news.ycombinator.com/item?id=51039208)
+- [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) — 58 pts &middot; [12 comments](https://news.ycombinator.com/item?id=51028412)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Fireship] "Anthropic's best model now comes with a very long naughty list..." — posted 22h ago
-  https://www.youtube.com/watch?v=aPqG5OIbiJo
+- [Greg Isenberg] "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)" — posted 21h ago
+  https://www.youtube.com/watch?v=UWYktifEeEc
   No transcript available
 
-- [Matt Wolfe] "I Put an AI Travel Agent to the Ultimate Test" — posted 3h ago
-  https://www.youtube.com/watch?v=q91oImliFYw
+- [Dan Martell] "AI Olympics" — posted 3h ago
+  https://www.youtube.com/watch?v=7eY8Myj5zQY
   No transcript available
 
-- [Matt Wolfe] "This 3D-Printed “Arm” Is Freakishly Strong" — posted 23h ago
-  https://www.youtube.com/watch?v=SIB2b2K161o
+- [Dan Martell] "Year End King's Club  💪 (free youth event in Kelowna)" — posted 17h ago
+  https://www.youtube.com/watch?v=hDirpLwyQIg
   No transcript available
 
-- [Greg Isenberg] "Do you need to be technical to build an app?" — posted 17h ago
-  https://www.youtube.com/watch?v=AoGPb2Ofdrw
+- [Dan Martell] "$20 or a Mystery Box? (he sent us a video later)" — posted 21h ago
+  https://www.youtube.com/watch?v=ZWu9RV6U998
   No transcript available
 
-- [Greg Isenberg] "Don't know how publish your project to GitHub just ask Claude to do it" — posted 19h ago
-  https://www.youtube.com/watch?v=FD9kC7JXLj4
+- [Tim Ferriss] "The Minimum Exercise Dose for Your Brain — Dr. Rhonda Patrick" — posted 4h ago
+  https://www.youtube.com/watch?v=n1uQsOoYtrk
   No transcript available
 
-- [Greg Isenberg] "Want to use a GitHub repo but don't know how? just ask claude" — posted 21h ago
-  https://www.youtube.com/watch?v=SPEqYSJbp8s
+- [GaryVee] "He got me" — posted 1h ago
+  https://www.youtube.com/watch?v=OOT8qMxf9aY
   No transcript available
 
-- [Greg Isenberg] "Open Sourcing is great way to grow your app" — posted 23h ago
-  https://www.youtube.com/watch?v=grV8pLFMx3g
+- [GaryVee] "Why Your Personal Brand Is Your Best Defense Against AI" — posted 5h ago
+  https://www.youtube.com/watch?v=Y3irTNjtfxs
   No transcript available
 
-- [Dan Martell] "Good, Better, Best (AI EDITION)" — posted 3h ago
-  https://www.youtube.com/watch?v=dfxrttlPIhA
-  No transcript available
-
-- [Dan Martell] "I Built a 1-Person Content Engine with AI" — posted 3h ago
-  https://www.youtube.com/watch?v=N66luPetsOA
-  No transcript available
-
-- [Dan Martell] "3 gifts to make more money (people always forget #3)" — posted 21h ago
-  https://www.youtube.com/watch?v=30sV3V1yKIQ
-  No transcript available
-
-- [GaryVee] "Calm down kids" — posted 1h ago
-  https://www.youtube.com/watch?v=VTvoNOVuXD4
-  No transcript available
-
-- [GaryVee] "Overrated Underrated - Holiday Edition" — posted 7h ago
-  https://www.youtube.com/watch?v=AyqKQGmtr4s
-  No transcript available
-
-- [The Diary Of A CEO] "HOW TO MAKE $10,000 A MONTH" — posted 2d ago
-  https://www.youtube.com/watch?v=YZmnnUPWKp4
+- [The Diary Of A CEO] "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy" — posted 10h ago
+  https://www.youtube.com/watch?v=cZsGxbTu6cg
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "China’s DeepSeek just hacked a simulated corporate network for less t..."
-  https://www.tiktok.com/@gigaqian/video/7722280623196343565
+- [@gigaqian] "The strangest part of getting a sixth finger might be taking it off. ..."
+  https://www.tiktok.com/@gigaqian/video/7722690520543235341
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -92,4 +69,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-23T18:20:21.621Z*
+*Daily Scrape — 2026-12-24T17:59:41.155Z*
