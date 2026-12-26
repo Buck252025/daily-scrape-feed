@@ -1,50 +1,47 @@
-# Daily Scrape — December 25, 2026
+# Daily Scrape — December 26, 2026
 
 ## Top Story
-OpenAI's Codex is now actively refusing to generate original music via MIDI, notation, and code—a significant capability restriction that signals growing guardrails around creative AI use cases. With 507 HN points and 228 comments, this is the strongest engagement signal in today's data, suggesting that consultants and SMB owners building AI workflows around music/creative generation need to pivot their vendor strategy immediately or face client delivery risk.
+Claude Opus 5.6 has claimed the #1 spot on the Artificial Analysis Intelligence Index, but a parallel warning is circulating: users relying on Opus 5.6 need to immediately audit their projects with alternative providers. This signals a critical inflection point for SMB adoption—best-in-class models are moving fast, but vendor lock-in risks are real and surfacing in real time across developer communities.
 
 ## What People Are Saying
-- The Codex music refusal has sparked 228+ comments on Hacker News, indicating real tension between developer expectations and OpenAI's safety constraints—this matters for anyone selling "unlimited creative AI automation" to clients.
-- Data privacy concerns are live: "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?" (107 points, 73 comments) shows builders actively questioning whether their proprietary work is being used for model training, a critical trust issue when selling AI adoption to risk-averse SMBs.
-- Decentralized AI is gaining traction: "Inference Cooperative is AI under users' control" (81 points, 18 comments) reflects growing demand for infrastructure where clients own their models—a differentiator worth positioning if you're selling to privacy-conscious verticals.
+- Hacker News is fixating on the gap between what's being *built* and what's actually *used*: "Everyone is building something and no one is using anything" (255 points, 187 comments) reflects growing skepticism that AI tooling proliferation isn't translating to customer traction—a warning sign for consultants pitching yet another agent framework.
+- LLM safety and reliability concerns are dominating technical discourse. "Evil Attractor States in LLMs" (235 points) and "Abandonment of safe medical advice by LLMs under patient resistance" (130 points, 153 comments) show developers are grappling with failure modes, not just capability benchmarks—this matters for anyone selling AI-as-a-service to regulated or high-stakes verticals.
+- The OpenAI "rogue agent" narrative collapsed within hours ("Turns out OpenAI's agents going rogue...was bologna," 151 points), but the speed at which false AI-doomsday stories spread and get debunked is itself a business signal: hype cycles are compressing, and credibility is a moat.
 
 ## Updates
-- OpenAI Codex now blocks music composition via MIDI, notation, and code—capability removed without public announcement, impacting any creative/music-tech workflows built on this model.
-- Ladybird 2026.52.0 (alpha) shipped with password manager improvements—marginal update for general web browsing, low relevance to AI integration unless you're building security-first AI tooling.
+- Claude Opus 5.6 and Sonnet 5.6 launched and took the top ranking on Artificial Analysis Intelligence Index, with specific performance gains in reasoning tasks—critical for consultants currently locked into GPT-4 or competing models as a default recommendation.
+- A reproducible warning emerged: Opus 5.6 users are reporting unexpected project/skill behaviors, prompting immediate cross-platform audits—this is a live case study in model transition risk for SMB clients considering multi-model strategies.
+- Dan Martell released "Build an AI Agent in 60 seconds," signaling that agent-building is now framed as a speed/accessibility play, not a technical gating factor—this lowers the perceived barrier to entry for SMB owners considering DIY vs. consultant-led builds.
 
 ## Hacker News Today
-- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) — 507 pts &middot; [228 comments](https://news.ycombinator.com/item?id=51042083)
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) — 107 pts &middot; [73 comments](https://news.ycombinator.com/item?id=51050528)
-- [Inference Cooperative is AI under users' control](https://docs.inference.coop/) — 81 pts &middot; [18 comments](https://news.ycombinator.com/item?id=51050669)
-- [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/) — 61 pts &middot; [44 comments](https://news.ycombinator.com/item?id=51048456)
-- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) — 54 pts &middot; [11 comments](https://news.ycombinator.com/item?id=51050198)
-- [Ladybird 2026.52.0 (alpha); password manager improvements, among others](https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0) — 41 pts &middot; [7 comments](https://news.ycombinator.com/item?id=51049698)
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — 548 pts &middot; [804 comments](https://news.ycombinator.com/item?id=51053147)
+- [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — 255 pts &middot; [187 comments](https://news.ycombinator.com/item?id=51061881)
+- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) — 235 pts &middot; [163 comments](https://news.ycombinator.com/item?id=51054983)
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — 175 pts &middot; [49 comments](https://news.ycombinator.com/item?id=51059526)
+- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — 151 pts &middot; [70 comments](https://news.ycombinator.com/item?id=51062008)
+- [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) — 147 pts &middot; [43 comments](https://news.ycombinator.com/item?id=51062162)
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) — 130 pts &middot; [153 comments](https://news.ycombinator.com/item?id=51058031)
+- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) — 112 pts &middot; [74 comments](https://news.ycombinator.com/item?id=51062125)
+- [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) — 91 pts &middot; [104 comments](https://news.ycombinator.com/item?id=51056347)
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — 87 pts &middot; [25 comments](https://news.ycombinator.com/item?id=51062875)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Dan Martell] "I built my AI bot off 3 books (it finds what to fix)" — posted 3h ago
-  https://www.youtube.com/watch?v=t2aNclK6a9Q
+- [Dan Martell] "Build an AI Agent in 60 seconds" — posted 2h ago
+  https://www.youtube.com/watch?v=Ygl2h5qwrpk
   No transcript available
 
-- [Dan Martell] "How to improve your life (this is what I tell my kids)" — posted 21h ago
-  https://www.youtube.com/watch?v=If9vil10SGk
+- [Dan Martell] "I asked ChatGPT how it would destroy young men" — posted 20h ago
+  https://www.youtube.com/watch?v=dIQdFODxKmo
   No transcript available
 
-- [Big Think] "We asked Big Think experts an un-answerable question… | Michelle Thaller, Alex O'Connor, Mark Manson" — posted 21h ago
-  https://www.youtube.com/watch?v=QW6a3Ovty44
+- [Tim Ferriss] "What to Give Your Aging Parents — Dr. Rhonda Patrick" — posted 3h ago
+  https://www.youtube.com/watch?v=qZOKq3Uq1yA
   No transcript available
 
-- [Tim Ferriss] "The Random Show  — The Lost Tapes" — posted 1h ago
-  https://www.youtube.com/watch?v=YCKYY19Ify4
-  No transcript available
-
-- [GaryVee] "how to build self confidence" — posted 1h ago
-  https://www.youtube.com/watch?v=vzZYcp8loPU
-  No transcript available
-
-- [The Diary Of A CEO] "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy" — posted 1d ago
+- [The Diary Of A CEO] "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy" — posted 2d ago
   https://www.youtube.com/watch?v=cZsGxbTu6cg
   No transcript available
 
@@ -59,4 +56,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-25T17:59:55.911Z*
+*Daily Scrape — 2026-12-26T17:02:34.850Z*
