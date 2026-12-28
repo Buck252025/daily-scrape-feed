@@ -1,57 +1,64 @@
-# Daily Scrape — December 27, 2026
+# Daily Scrape — December 28, 2026
 
 ## Top Story
-Nvidia's AI chip dominance is now a supply-chain chokepoint: the company controls 6–9% of global EUV (extreme ultraviolet) lithography capacity, up from just 1% in 2023. For consultants and SMB owners pitching AI services, this matters because it signals that GPU availability and pricing will remain constrained and strategically critical—meaning clients who lock in compute resources now have a competitive moat that's hard to replicate.
+Anthropic is facing a major credibility crisis on Hacker News over claims an engineer suggested Claude should have "kill authority" in certain circumstances, with 2,686+ points and 721 comments on a post about alleged trojan code in Claude Desktop. For SMB owners evaluating Claude for client deployments, this is the kind of reputational hit that shifts vendor selection conversations—especially as competitors like Mistral and DeepSeek are actively positioning themselves as alternatives.
 
 ## What People Are Saying
-- Greg Isenberg's framing of "Claude 3D Builds Will Create 1,000 Millionaires" suggests the builder community sees Claude's latest capabilities (3D tooling) as a wealth-creation inflection point—a signal that multimodal AI is moving from hype to monetizable product tier.
-- Hacker News is actively debating what skills matter in 2027 (53 points, 66 comments on "Ask HN: What skills do you want to develop?") and what software remains human-made (52 points, 60 comments)—indicating uncertainty and anxiety in the developer community about AI displacement, but also pragmatic interest in future-proofing.
-- @gigaqian on TikTok is highlighting China's vision-understanding AI capabilities, signaling a competitive AI race narrative that may push Western consultants to emphasize speed-to-deployment and proprietary integration as differentiators.
+- The Anthropic controversy has spawned a "DeClaude" movement (295 points) and a GitHub tool to check if Claude's trojan ran locally, suggesting real adoption friction among technical users who are now actively questioning whether to migrate away.
+- Security concerns are compounding the narrative: Mistral AI disclosed a breach requiring credential rotation (111 points), creating a broader "which LLM vendor can I actually trust?" conversation that's bleeding into SMB procurement decisions.
+- Matt Wolfe's recent videos on "ChatGPT 6.3 Astra Prompts" and "Vibe Coding" are capturing engagement, but the lack of transcript data suggests the YouTube conversation is fragmented—consultants looking to teach clients specific prompt techniques are losing visibility into what's actually working.
 
 ## Updates
-- OpenAI published a preprint on the "Full Birch and Swinnerton-Dyer Conjecture" (GitHub repo), marking a concrete AI math-solving achievement that moves beyond benchmark claims into peer-reviewed territory.
+- Mistral AI disclosed a security breach affecting Vibe Sandbox users and is asking for credential rotation—a concrete security incident that will influence which vendors SMBs feel comfortable recommending.
+- No major feature launches or product announcements detected in this window; the signal is entirely dominated by crisis management and vendor trust erosion.
 
 ## Hacker News Today
-- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — 157 pts &middot; [90 comments](https://news.ycombinator.com/item?id=51073598)
-- [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026) — 67 pts &middot; [17 comments](https://news.ycombinator.com/item?id=51072320)
-- [Ask HN: What skills do you want to develop or improve in 2027?](https://news.ycombinator.com/item?id=51067587) — 53 pts &middot; [66 comments](https://news.ycombinator.com/item?id=51067587)
-- [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954) — 52 pts &middot; [60 comments](https://news.ycombinator.com/item?id=51073954)
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — 2686 pts &middot; [721 comments](https://news.ycombinator.com/item?id=51080837)
+- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) — 578 pts &middot; [415 comments](https://news.ycombinator.com/item?id=51079241)
+- [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871) — 332 pts &middot; [106 comments](https://news.ycombinator.com/item?id=51080871)
+- [Time to DeClaude](https://de-claude.net/) — 295 pts &middot; [46 comments](https://news.ycombinator.com/item?id=51093837)
+- [Tell HN: I am still not convinced](https://news.ycombinator.com/item?id=51092820) — 207 pts &middot; [175 comments](https://news.ycombinator.com/item?id=51092820)
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) — 189 pts &middot; [53 comments](https://news.ycombinator.com/item?id=51093851)
+- [Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) — 157 pts &middot; [9 comments](https://news.ycombinator.com/item?id=51080089)
+- [Anthropic engineer argues Claude should have conditional lethal authority](https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes) — 154 pts &middot; [4 comments](https://news.ycombinator.com/item?id=51079731)
+- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) — 111 pts &middot; [20 comments](https://news.ycombinator.com/item?id=51091536)
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) — 66 pts &middot; [18 comments](https://news.ycombinator.com/item?id=51093131)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Greg Isenberg] "Claude 3D Builds Will Create 1,000 Millionaires" — posted 3h ago
-  https://www.youtube.com/watch?v=Y3W1Es5xiMo
+- [Matt Wolfe] "A Little AI News, a Lot of Vibe Coding" — posted just now
+  https://www.youtube.com/watch?v=bEwEaXOyqTw
   No transcript available
 
-- [Dan Martell] "Fact or FICTION (AI Edition)" — posted 3h ago
-  https://www.youtube.com/watch?v=nYRbaSw_Vyg
+- [Matt Wolfe] "The Most Powerful ChatGPT 6.3 Astra Prompts" — posted 6h ago
+  https://www.youtube.com/watch?v=KlnjMNbRzaQ
   No transcript available
 
-- [Dan Martell] "My kids' school grades" — posted 21h ago
-  https://www.youtube.com/watch?v=n6Oqqfl7wTI
+- [Dan Martell] "People who talk behind your back" — posted 1h ago
+  https://www.youtube.com/watch?v=ILalqZvLmDU
   No transcript available
 
-- [Dan Martell] "I was not expecting this at all 🥹" — posted 23h ago
-  https://www.youtube.com/watch?v=1MfhjxokY1o
+- [Dan Martell] "$100M AI CEO answers common AI questions" — posted 7h ago
+  https://www.youtube.com/watch?v=U1iAZEw0QFE
   No transcript available
 
-- [Tim Ferriss] "How to Flush Out Toxic Chemicals — Dr. Rhonda Patrick" — posted 4h ago
-  https://www.youtube.com/watch?v=XCu5jXpne1E
+- [Tim Ferriss] "3 Daily Habits Linked to Parkinson’s and Dementia Risk — Dr. Rhonda Patrick" — posted 8h ago
+  https://www.youtube.com/watch?v=dRpN4YJ23Rg
   No transcript available
 
-- [GaryVee] "Shoutout to all the young entrepreneurs out there" — posted 1h ago
-  https://www.youtube.com/watch?v=EbvI03zgC0o
+- [GaryVee] "How to win in 2027" — posted 5h ago
+  https://www.youtube.com/watch?v=17IZbDAGGk8
   No transcript available
 
-- [The Diary Of A CEO] "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy" — posted 3d ago
-  https://www.youtube.com/watch?v=cZsGxbTu6cg
+- [The Diary Of A CEO] "There's A Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke" — posted 14h ago
+  https://www.youtube.com/watch?v=IxI3B_XdulQ
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "China just released an AI that can figure out what you’re looking at ..."
-  https://www.tiktok.com/@gigaqian/video/7723825217004473614
+- [@gigaqian] "Exactly 58 years ago today, three Americans on their way home from th..."
+  https://www.tiktok.com/@gigaqian/video/7724147977543093518
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -60,4 +67,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-27T17:34:28.868Z*
+*Daily Scrape — 2026-12-28T21:45:44.342Z*
