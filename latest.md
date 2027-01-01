@@ -1,89 +1,84 @@
-# Daily Scrape — December 31, 2026
+# Daily Scrape — January 1, 2027
 
 ## Top Story
-Claude's privacy infrastructure is collapsing under scrutiny. Anthropic's Claude Desktop has been caught sending plaintext chat titles, hardware details, and telemetry to third-party trackers via cloaked subdomains—with zero exemptions for enterprise customers—while simultaneously rolling out unexplained "safety" restrictions (Claude 5.6 now blocks genealogical research). This matters immediately to SMB consultants selling AI services: your clients' data handling claims are now actively under fire, and recommending Claude without disclosing these tracking practices exposes you to liability while undermining trust in the entire "privacy-first" LLM narrative that many AI integrators have been selling.
+Anthropic is facing a credibility crisis. Multiple high-engagement Hacker News posts surface user frustration—aggressive license checking in Opus 5.5 (868 points), inability to change account emails (382 points), and a meta thread asking "What explains Anthropic's recent string of unpopular decisions?" (149 points, 140 comments). Matt Wolfe's viral video title "Anthropic Really Messed This Up" signals this sentiment is breaking into mainstream creator circles. For SMBs evaluating Claude for AI integration, trust erosion around a vendor matters immediately.
 
 ## What People Are Saying
-- Hacker News users are treating Claude's privacy violations as a systemic failure, not a bug: the "Claude Sift Beacon Evidence" post hit 1264 points with heavy discussion around third-party tracker integration, while separate posts on plaintext telemetry and class action complaints are piling up in real-time—signaling this is becoming a credibility crisis, not a one-off incident.
-- @gigaqian on TikTok flagged a massive code dump (18M+ lines) on GitHub without context, hinting at either a security concern or a supply-chain risk that the broader developer community is only starting to process—relevant because SMBs integrating LLM code generation into workflows may inherit these risks unknowingly.
-- The financial pressure angle is bleeding through: OpenAI lost more money in 3 months than Anthropic has in its entire history yet still plans to go public, while Greg Isenberg's YouTube series ("The 4 Best AI Startup Ideas to Make $2,740/day in 2027") and GaryVee's focus on unconventional monetization (garage cleaning at $699, live-selling handbags) suggest the consultant audience is hunting for alternative revenue models as the LLM licensing and integration market consolidates around a few expensive players.
+- Developers are actively shopping for Claude alternatives; "Ask HN: Good alternatives to Claude?" hit 520 points with 331 comments, indicating real churn risk among builders who were Claude-first.
+- Privacy and tracking concerns are converging: one LessWrong post reports "Newer Claude seems more willing to implement user tracking," while Hacker News flagged that Codex Desktop sends raw Git diffs to analytics even when disabled (959 points)—both signal vendor trust is fragmenting around data handling.
+- There's palpable tension between AI hype and lived reality: the MIT Press essay "Silicon Valley's obsession with AI looks a lot like religion" resonated with 347 points and 280 comments, suggesting builders and consultants are fatigued by disconnects between marketing narratives and actual product behavior.
 
 ## Updates
-- Claude Desktop's privacy controls have a documented bypass: users can disable "training and analytics" in settings, but ChatGPT Desktop still uploads local code—this is now public knowledge and will shape client procurement conversations around data residency and compliance.
-- GNU Project formally issued guidance discouraging LLM-generated code contributions to open-source packages, raising the bar for code quality and liability in AI-assisted development—critical for consultants advising clients on build-vs.-buy decisions for custom AI integrations.
-- Multiple class action complaints are live against Anthropic (Hacker News tracking "Anthropic Claude Desktop Privacy Class Action Complaint" at 200+ points), suggesting legal risk is no longer theoretical for companies recommending Claude without full disclosure of telemetry practices.
+- Microsoft released TRELLIS.3 (240 points)—a new model/framework that warrants checking if it's positioning as a Claude or OpenAI alternative for integration work.
+- Opus 5.5 enforcement of license checking is now live and causing friction; this is a real product change affecting compliance workflows for consultants building on Claude.
 
 ## Hacker News Today
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — 1264 pts &middot; [420 comments](https://news.ycombinator.com/item?id=51130170)
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 964 pts &middot; [355 comments](https://news.ycombinator.com/item?id=51133672)
-- [Request Your Claude Data](https://declauding.org/) — 280 pts &middot; [43 comments](https://news.ycombinator.com/item?id=51128612)
-- [Anthropic Claude Desktop Privacy Class Action Complaint](https://www.hallattorneys.com/dockets/anthropic) — 200 pts &middot; [47 comments](https://news.ycombinator.com/item?id=51129158)
-- [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636) — 196 pts &middot; [27 comments](https://news.ycombinator.com/item?id=51131263)
-- [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) — 182 pts &middot; [182 comments](https://news.ycombinator.com/item?id=51133791)
-- [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) — 124 pts &middot; [91 comments](https://news.ycombinator.com/item?id=51122825)
-- [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers) — 113 pts &middot; [11 comments](https://news.ycombinator.com/item?id=51134890)
-- [Please Do Not Install Code Generated by LLMs into GNU Packages](https://www.gnu.org/philosophy/tentative-no-llm-code.html) — 95 pts &middot; [99 comments](https://news.ycombinator.com/item?id=51131794)
-- [Unrequested "safety" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev) — 90 pts &middot; [23 comments](https://news.ycombinator.com/item?id=51132673)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — 959 pts &middot; [2 comments](https://news.ycombinator.com/item?id=51143884)
+- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) — 868 pts &middot; [616 comments](https://news.ycombinator.com/item?id=51139671)
+- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) — 520 pts &middot; [331 comments](https://news.ycombinator.com/item?id=51139409)
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) — 382 pts &middot; [247 comments](https://news.ycombinator.com/item?id=51145835)
+- [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) — 347 pts &middot; [280 comments](https://news.ycombinator.com/item?id=51147543)
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) — 240 pts &middot; [86 comments](https://news.ycombinator.com/item?id=51148915)
+- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) — 171 pts &middot; [118 comments](https://news.ycombinator.com/item?id=51147905)
+- [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125) — 153 pts &middot; [76 comments](https://news.ycombinator.com/item?id=51142125)
+- [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) — 149 pts &middot; [140 comments](https://news.ycombinator.com/item?id=51140488)
+- [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) — 107 pts &middot; [31 comments](https://news.ycombinator.com/item?id=51148557)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Matt Wolfe] "My Biggest 2027 AI Prediction" — posted 4h ago
-  https://www.youtube.com/watch?v=rv4Y7M4uGGs
+- [Matt Wolfe] "AI News: Anthropic Really Messed This Up" — posted 3h ago
+  https://www.youtube.com/watch?v=djqWBt0TY1A
   No transcript available
 
-- [Matt Wolfe] "AI News + Vibe Coding Games With Chat" — posted 16h ago
-  https://www.youtube.com/watch?v=gUOe-SmydV8
+- [Matt Wolfe] "I Used Photoshop With NO HANDS" — posted 5h ago
+  https://www.youtube.com/watch?v=gkcx22Z7lqs
   No transcript available
 
-- [Matt Wolfe] "My Spanish Tutor Is An AI Waiter" — posted 21h ago
-  https://www.youtube.com/watch?v=5Tkm88jI2ZY
+- [Lex Fridman] "AI Cyberattacks, Breaking Encryption, Spying, Hacking & Software Exploits | Lex Fridman Podcast #508" — posted 20h ago
+  https://www.youtube.com/watch?v=NljjYWP_4g0
   No transcript available
 
-- [Greg Isenberg] "Start a data brokering businesses" — posted just now
-  https://www.youtube.com/watch?v=RvuCK8t9o7Y
+- [Greg Isenberg] "Sell local AI to businesses" — posted 22h ago
+  https://www.youtube.com/watch?v=LMwuGYBamsE
   No transcript available
 
-- [Greg Isenberg] "Build apps for normal people" — posted 2h ago
-  https://www.youtube.com/watch?v=FmCkfcsKK74
+- [Dan Martell] "2027 AI Predictions from a $100M CEO" — posted 4h ago
+  https://www.youtube.com/watch?v=sAKAdxyLWFs
   No transcript available
 
-- [Greg Isenberg] "The 4 Best AI Startup Ideas to Make $2,740/day in 2027" — posted 20h ago
-  https://www.youtube.com/watch?v=HXrD7kddf9A
+- [Dan Martell] "My kids don't get an allowance" — posted 22h ago
+  https://www.youtube.com/watch?v=g-bD2gppfHY
   No transcript available
 
-- [Dan Martell] "What to use each AI Tool for" — posted 4h ago
-  https://www.youtube.com/watch?v=KmqGs0BTOZw
+- [Big Think] "Dating apps are making us worse people | Christine Emba: Full Interview" — posted 5h ago
+  https://www.youtube.com/watch?v=aJzbYdFsq5A
   No transcript available
 
-- [Dan Martell] "Meetings are the biggest time waster in any company" — posted 22h ago
-  https://www.youtube.com/watch?v=T3moqmeJOm8
+- [GaryVee] "My BEST marketing advice in one word" — posted 2h ago
+  https://www.youtube.com/watch?v=b7pa3otHq20
   No transcript available
 
-- [GaryVee] "She barely stops on each handbag. That’s how she sells them live." — posted just now
-  https://www.youtube.com/watch?v=C4PRz8yGzso
+- [GaryVee] "In 2008, I asked a livestream who still read the paper" — posted 18h ago
+  https://www.youtube.com/watch?v=MMoBQZNsSfc
   No transcript available
 
-- [GaryVee] "Do you still wanna be working and grinding when you're 60 and 70?" — posted 2h ago
-  https://www.youtube.com/watch?v=ThE6H8jW9iw
+- [GaryVee] "A guy on a skateboard gave Ocean Spray an ad it couldn’t buy" — posted 20h ago
+  https://www.youtube.com/watch?v=TdoWxBnwSr8
   No transcript available
 
-- [GaryVee] "He cleans garages for $699. I asked why he still had a day job." — posted 2h ago
-  https://www.youtube.com/watch?v=4Hrx0G4Ahc8
+- [GaryVee] "Why so many businesses have AAA in their name" — posted 22h ago
+  https://www.youtube.com/watch?v=hooB_FXD-eI
   No transcript available
 
-- [GaryVee] "A parent asked how to keep a 9-year-old safe online" — posted 7h ago
-  https://www.youtube.com/watch?v=xEGm2ORgH04
-  No transcript available
-
-- [The Diary Of A CEO] "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More" — posted 11h ago
+- [The Diary Of A CEO] "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More" — posted 1d ago
   https://www.youtube.com/watch?v=qsc5IrKVDPg
   No transcript available
 
 ## Latest on TikTok
-- [@gigaqian] "Someone just uploaded 18,164,373 lines of code to GitHub that could f..."
-  https://www.tiktok.com/@gigaqian/video/7725264621996625166
+- [@gigaqian] "The man who spent 14 years running Nvidia’s business in China just un..."
+  https://www.tiktok.com/@gigaqian/video/7725616143880178958
 
 ## Top Reddit Posts
 _No Reddit data collected._
@@ -92,4 +87,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2026-12-31T19:10:36.312Z*
+*Daily Scrape — 2027-01-01T19:10:09.797Z*
