@@ -1,78 +1,53 @@
-# Daily Scrape — January 1, 2027
+# Daily Scrape — January 2, 2027
 
 ## Top Story
-Anthropic is facing a credibility crisis. Multiple high-engagement Hacker News posts surface user frustration—aggressive license checking in Opus 5.5 (868 points), inability to change account emails (382 points), and a meta thread asking "What explains Anthropic's recent string of unpopular decisions?" (149 points, 140 comments). Matt Wolfe's viral video title "Anthropic Really Messed This Up" signals this sentiment is breaking into mainstream creator circles. For SMBs evaluating Claude for AI integration, trust erosion around a vendor matters immediately.
+The productivity paradox is now undeniable: despite 18+ months of aggressive AI adoption, enterprise productivity metrics haven't budged. The Economist's "AI doesn't seem to have lifted productivity" (130 points, 175 comments on HN) is sparking serious conversation about whether we've been selling the wrong story to SMBs. For consultants positioning AI adoption, this is a credibility crisis—your clients are asking harder questions about ROI, and the narrative that "AI = instant efficiency" no longer holds water.
 
 ## What People Are Saying
-- Developers are actively shopping for Claude alternatives; "Ask HN: Good alternatives to Claude?" hit 520 points with 331 comments, indicating real churn risk among builders who were Claude-first.
-- Privacy and tracking concerns are converging: one LessWrong post reports "Newer Claude seems more willing to implement user tracking," while Hacker News flagged that Codex Desktop sends raw Git diffs to analytics even when disabled (959 points)—both signal vendor trust is fragmenting around data handling.
-- There's palpable tension between AI hype and lived reality: the MIT Press essay "Silicon Valley's obsession with AI looks a lot like religion" resonated with 347 points and 280 comments, suggesting builders and consultants are fatigued by disconnects between marketing narratives and actual product behavior.
+- Simon Willison's breakdown of "2026 in LLMs: The year of tools in a loop" (404 points, 209 comments) signals the community is pivoting from raw model capability to agent orchestration—the real money is in systems that *do work*, not just generate text. This reframes the SMB pitch from "better writing" to "autonomous workflows."
+- The Anthropic data-sharing incident (60 points) combined with Claude fraud module prompt-injection vulnerabilities (44 points) reveals trust is the new competitive moat—enterprises are quietly worried about what their LLMs are sending where, which directly impacts your integration risk narrative.
+- Hacker News is split on whether weight-space programming is overhyped (73 points) vs. whether old hardware (Dell Optiplex running 27B models at 15 tps) proves local, on-prem LLM deployment is viable—this matters for consultants selling edge AI and data-privacy-first deployments.
 
 ## Updates
-- Microsoft released TRELLIS.3 (240 points)—a new model/framework that warrants checking if it's positioning as a Claude or OpenAI alternative for integration work.
-- Opus 5.5 enforcement of license checking is now live and causing friction; this is a real product change affecting compliance workflows for consultants building on Claude.
+- Anthropic apologized for sharing Claude chat and location data with third parties—a direct blow to the "enterprise-grade safety" positioning many integration consultants lean on.
+- OpenAudible has been discontinued—a smaller signal, but indicates consolidation in the AI-audio tooling space; any consultant selling audio-based AI workflows should audit their stack.
 
 ## Hacker News Today
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — 959 pts &middot; [2 comments](https://news.ycombinator.com/item?id=51143884)
-- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) — 868 pts &middot; [616 comments](https://news.ycombinator.com/item?id=51139671)
-- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) — 520 pts &middot; [331 comments](https://news.ycombinator.com/item?id=51139409)
-- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) — 382 pts &middot; [247 comments](https://news.ycombinator.com/item?id=51145835)
-- [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) — 347 pts &middot; [280 comments](https://news.ycombinator.com/item?id=51147543)
-- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) — 240 pts &middot; [86 comments](https://news.ycombinator.com/item?id=51148915)
-- [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) — 171 pts &middot; [118 comments](https://news.ycombinator.com/item?id=51147905)
-- [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125) — 153 pts &middot; [76 comments](https://news.ycombinator.com/item?id=51142125)
-- [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) — 149 pts &middot; [140 comments](https://news.ycombinator.com/item?id=51140488)
-- [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) — 107 pts &middot; [31 comments](https://news.ycombinator.com/item?id=51148557)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) — 404 pts &middot; [209 comments](https://news.ycombinator.com/item?id=51154827)
+- [France Wants More ID Checks. Its ID Agency Just Got Hacked. Again](https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks) — 215 pts &middot; [54 comments](https://news.ycombinator.com/item?id=51161166)
+- [AI doesn't seem to have lifted productivity](https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity) — 130 pts &middot; [175 comments](https://news.ycombinator.com/item?id=51161766)
+- [OpenAudible has been discontinued](https://openaudible.org/) — 92 pts &middot; [46 comments](https://news.ycombinator.com/item?id=51154626)
+- [Old Dell Optiplex running 27B model at 15 tps](https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/) — 77 pts &middot; [60 comments](https://news.ycombinator.com/item?id=51160922)
+- [I don't get the 'Weight-Space Programming' hype](https://char.lt/blog/2027/01/on-weight-space-programming/) — 73 pts &middot; [49 comments](https://news.ycombinator.com/item?id=51160450)
+- [Anthropic Apologizes for Sharing Claude Chat and Location Data](https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data) — 60 pts &middot; [23 comments](https://news.ycombinator.com/item?id=51160796)
+- [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/) — 48 pts &middot; [52 comments](https://news.ycombinator.com/item?id=51159069)
+- [Claude fraud modules use prompt injection to deter agents from doing writeups](https://news.ycombinator.com/item?id=51153304) — 44 pts &middot; [9 comments](https://news.ycombinator.com/item?id=51153304)
 
 ## On Threads
 _No new post pulled today._
 
 ## New YouTube Videos
-- [Matt Wolfe] "AI News: Anthropic Really Messed This Up" — posted 3h ago
-  https://www.youtube.com/watch?v=djqWBt0TY1A
+- [Matt Wolfe] "This Gadget Makes Any Car Driverless!" — posted 3h ago
+  https://www.youtube.com/watch?v=TjQP3I74V3Y
   No transcript available
 
-- [Matt Wolfe] "I Used Photoshop With NO HANDS" — posted 5h ago
-  https://www.youtube.com/watch?v=gkcx22Z7lqs
+- [Dan Martell] "2027 AI Tools for Every Task" — posted 3h ago
+  https://www.youtube.com/watch?v=hZu7A0Y9j7E
   No transcript available
 
-- [Lex Fridman] "AI Cyberattacks, Breaking Encryption, Spying, Hacking & Software Exploits | Lex Fridman Podcast #508" — posted 20h ago
-  https://www.youtube.com/watch?v=NljjYWP_4g0
+- [Dan Martell] "Once You Understand This, You’ll Stop Working Hard" — posted 3h ago
+  https://www.youtube.com/watch?v=h6wvQeYeTLk
   No transcript available
 
-- [Greg Isenberg] "Sell local AI to businesses" — posted 22h ago
-  https://www.youtube.com/watch?v=LMwuGYBamsE
+- [Dan Martell] "What fatherhood has taught me" — posted 21h ago
+  https://www.youtube.com/watch?v=Wqok9n-lfMU
   No transcript available
 
-- [Dan Martell] "2027 AI Predictions from a $100M CEO" — posted 4h ago
-  https://www.youtube.com/watch?v=sAKAdxyLWFs
+- [GaryVee] "The reason you should Gfo out tonight and hit on the prettiest girl (if you're single)" — posted 1h ago
+  https://www.youtube.com/watch?v=mj0OMLll2RI
   No transcript available
 
-- [Dan Martell] "My kids don't get an allowance" — posted 22h ago
-  https://www.youtube.com/watch?v=g-bD2gppfHY
-  No transcript available
-
-- [Big Think] "Dating apps are making us worse people | Christine Emba: Full Interview" — posted 5h ago
-  https://www.youtube.com/watch?v=aJzbYdFsq5A
-  No transcript available
-
-- [GaryVee] "My BEST marketing advice in one word" — posted 2h ago
-  https://www.youtube.com/watch?v=b7pa3otHq20
-  No transcript available
-
-- [GaryVee] "In 2008, I asked a livestream who still read the paper" — posted 18h ago
-  https://www.youtube.com/watch?v=MMoBQZNsSfc
-  No transcript available
-
-- [GaryVee] "A guy on a skateboard gave Ocean Spray an ad it couldn’t buy" — posted 20h ago
-  https://www.youtube.com/watch?v=TdoWxBnwSr8
-  No transcript available
-
-- [GaryVee] "Why so many businesses have AAA in their name" — posted 22h ago
-  https://www.youtube.com/watch?v=hooB_FXD-eI
-  No transcript available
-
-- [The Diary Of A CEO] "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More" — posted 1d ago
+- [The Diary Of A CEO] "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More" — posted 2d ago
   https://www.youtube.com/watch?v=qsc5IrKVDPg
   No transcript available
 
@@ -87,4 +62,4 @@ _No Reddit data collected._
 _No Twitter data collected._
 
 ---
-*Daily Scrape — 2027-01-01T19:10:09.797Z*
+*Daily Scrape — 2027-01-02T17:38:12.209Z*
